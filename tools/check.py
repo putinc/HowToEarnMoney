@@ -1,0 +1,34 @@
+"""Recompute selected book examples and generate a traceable source index."""
+from pathlib import Path
+import re, math
+from urllib.parse import urlsplit, unquote
+ROOT = Path(__file__).resolve().parents[1]
+parts = sorted(p for d in ('book','library','guide') for p in (ROOT/d).glob('[0-9][0-9].md'))
+seen = {}
+for path in parts:
+    body = path.read_text(encoding='utf-8')
+    assert body.startswith('# '), path
+    for label, link in re.findall(r'\[([^\]]+)\]\(([^)]+)\)',body):
+        if urlsplit(link).scheme in ('http','https'):
+            seen.setdefault(link,{}).setdefault(path.relative_to(ROOT).as_posix(),label)
+        else:
+            assert (path.parent / unquote(urlsplit(link).path)).is_file(), (path,link)
+out=['# 原文与数据索引','','按首次出现位置列出。相同网址合并，论文的不同版本、不同页面和同一研究的追踪可能各占一行。来源类型与边界见对应章节。','','|编号|原文或定位|出现位置|','|---|---|---|']
+for i,(url, refs) in enumerate(seen.items(),1):
+    label=next(iter(refs.values())).replace('|','／')
+    out.append(f'|{i:02}|[{label}]({url})|'+ ' · '.join(f'[{k[:-3]}]({k})' for k in refs)+'|')
+(ROOT/'SOURCES.md').write_text('\n'.join(out)+'\n',encoding='utf-8')
+def peak(flows):
+    return max([0]+[-sum(flows[:i]) for i in range(1,len(flows)+1)])
+assert peak([-800,-500,1800])==1300
+assert peak([600,-800,-500,-700,1200])==1400
+assert (math.ceil(500/9),math.ceil(700/9),math.ceil(900/11))==(56,78,82)
+assert [9*q-700 for q in (50,70,80,90)]==[-250,-70,20,110]
+assert abs((1/10.1)/(.5/8.2)-1.624)<.001
+assert [round(x/23769*100,2) for x in (2551,21218,12512,4294,6488,8706,7130)]==[10.73,89.27,52.64,18.07,27.30,36.63,30.00]
+assert round((32894706/35269083-1)*100,2)==-6.73
+assert 99*80-45*100-800-200-2000-320==100
+assert math.ceil(18000/624*100)==2885
+assert math.ceil((600+35*10)/(300-80-4*35))==12
+assert (40-10)//4==7
+print(len(parts),'readings,',len(seen),'unique URLs. Selected arithmetic checks passed.')

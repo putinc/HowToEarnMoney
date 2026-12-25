@@ -1,0 +1,1512 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-ZGZxruP995SM9BWw7NVUcoS3HFsegFlhO+5qgAU8lak='; form-action 'none'; base-uri 'none'">
+<title>普通人的赚钱指南·第一卷 从第一笔收入到重新开始</title><style>:root{--paper:#faf8f1;--ink:#243834;--deep:#154c42;--light:#e8efe8;--accent:#983f23;--rule:#d2d9ce;--ui:system-ui,sans-serif}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:16px/1.7 var(--ui);margin:0}
+header{position:sticky;top:0;z-index:3;background:var(--deep);color:#fff;display:flex;align-items:center;gap:24px;padding:0 max(3vw,calc((100% - 1230px)/2));height:66px}
+.brand,.brand:hover{font:700 22px/1.3 "Songti SC",serif;color:#fff;text-decoration:none;letter-spacing:1px}
+header span{color:#e1e7d4;font-size:14px}
+button,input{font:inherit;color:inherit;border:1px solid var(--rule);padding:7px 12px;border-radius:5px}
+button{cursor:pointer;background:transparent;font-size:14px}
+button:hover{background:#ffffff26}
+#print{margin-left:auto}
+#menu{display:none}
+.layout{display:grid;grid-template-columns:282px minmax(0,810px);gap:clamp(30px,6vw,95px);max-width:1250px;padding:0 18px;margin:auto}
+aside{position:sticky;top:66px;align-self:start;height:calc(100vh - 66px);overflow:auto;border-right:1px solid var(--rule);padding:24px 20px 60px 0;font-size:14px;scrollbar-width:thin}
+input{width:100%;display:block;background:white;color:#18362c;margin:5px 0;font-size:16px}
+.quick{display:flex;gap:15px;margin:10px 0}
+aside h3,.part,small,.find{font:650 13px/1.6 var(--ui);color:var(--accent);letter-spacing:1px}
+aside h3{margin:24px 0 8px;border-top:1px solid var(--rule);padding-top:14px}
+a{color:#006b5e;text-decoration-thickness:1px;text-underline-offset:4px;overflow-wrap:anywhere}
+a:hover{color:var(--accent)}
+aside a{display:block;text-decoration:none;padding:6px 7px;line-height:1.55;color:var(--ink)}
+aside a:hover,aside a[aria-current]{background:var(--light);border-left:3px solid var(--deep);padding-left:4px;color:var(--deep)}
+.quick a{flex:1;border:1px solid var(--rule);text-align:center}
+#results a{border-bottom:1px solid var(--rule);padding-block:12px}
+#results small{display:block;font-size:12px;margin-bottom:5px}
+main{padding:clamp(30px,5vw,70px) 0;min-width:0}
+article{font:18px/1.95 "Songti SC","Noto Serif CJK SC","Source Han Serif SC",serif;overflow-wrap:anywhere}
+html.ready article:not(.active){display:none}
+h1,h2,h3{line-height:1.45;letter-spacing:.025em;text-wrap:pretty}
+h1{font-size:clamp(29px,3vw,40px);margin:.35em 0 .8em;border-bottom:2px solid var(--deep);padding-bottom:.7em}
+h2{font-size:1.42em;margin:2em 0 .7em;color:var(--deep)}
+h3{font-size:1.14em;margin:1.7em 0 .7em}
+p,li{margin:.85em 0}
+ul,ol{padding-inline-start:1.5em}
+blockquote,pre{background:#edf0e7;border-left:3px solid var(--deep);padding:9px 1.2em;margin:1.4em 0}
+pre{white-space:pre-wrap;font-size:.9em}
+table{display:block;overflow-x:auto;font:15px/1.65 var(--ui);border-collapse:collapse;margin:26px 0;font-variant-numeric:tabular-nums}
+th,td{text-align:left;vertical-align:top;min-width:94px;padding:10px 12px;border-bottom:1px solid var(--rule)}
+th{background:var(--deep);color:white}
+tr:nth-child(even){background:#eef1ea}
+form{padding:24px;background:var(--light);font:16px/1.65 var(--ui);margin:30px 0}
+form h3{margin:.35em 0;font-size:22px}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;font-size:14px}
+output{color:var(--accent);display:block;white-space:pre-wrap;font-weight:600;margin:20px 0}
+footer{border-top:1px solid var(--rule);margin-top:50px;padding:25px 0;color:#647368;font-size:14px}
+footer div{display:flex;justify-content:space-between;margin-bottom:25px}
+#next{margin-left:auto}
+:target,[id]{scroll-margin-top:85px}
+@media(max-width:860px){
+header{height:58px;gap:4px;padding:0 10px;justify-content:space-between}
+header span{display:none}
+.brand,.brand:hover{font-size:16px;letter-spacing:0}
+button{font-size:12px;padding:7px 6px}
+#menu{display:block}
+#print{margin:0}
+.layout{display:block}
+aside{position:fixed;z-index:2;left:0;top:58px;right:0;height:calc(100vh - 58px);height:calc(100dvh - 58px);padding:20px;background:var(--paper);display:none}
+aside.open{display:block}
+article{font-size:17px}
+form{padding:16px}
+.fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media print{
+header,aside,footer,form{display:none!important}
+html.ready article:not(.active),article{display:block!important;font-size:11pt;break-before:page}
+article:first-child{break-before:auto}
+body,.layout,main{display:block;background:white;margin:0;padding:0}
+table{display:table;overflow:visible;font-size:9pt}
+th,td{min-width:0;padding:4px;background:white;color:black}
+h1,h2,h3{break-after:avoid}
+tr{break-inside:avoid}
+}
+</style></head>
+<body><header><button id="menu" aria-expanded="false" aria-controls="rail">目录与搜索</button>
+<a class="brand" href="#book-00">普通人的赚钱指南</a><span>第一卷　从第一笔收入到重新开始</span>
+<button id="print">打印全书</button></header>
+<div class="layout"><aside id="rail"><label class="find">全文检索<input id="query" type="search" placeholder="搜索原典、概念或案例" autocomplete="off"></label>
+<div class="quick"><a href="#stock">进货</a><a href="#fund">攒钱</a><a href="#shop">接单</a></div>
+<nav id="toc"><h3>基础课程</h3><a href="#book-00">写在第一课之前　如果重新来过，你还剩什么？</a><a href="#book-01">第一章　什么可以当作公理？</a><a href="#book-02">第二章　一个月赚了钱，为什么周五还会断钱？</a><a href="#book-03">第三章　能力、证明和报酬，是三件事</a><a href="#book-04">第四章　穷人翻身究竟缺什么？</a><a href="#book-05">第五章　贱到什么程度才值得买？</a><a href="#book-06">第六章　谁会付钱，谁又能留下钱？</a><a href="#book-07">第七章　能复制一万份的东西，为什么仍会亏钱？</a><a href="#book-08">第八章　第一桶金以后，怎样知道自己能停多久？</a><a href="#book-09">第九章　同一套原理，怎样进入不同行业？</a><h3>原典读本</h3><a href="#library-01">一俸到底值多少钱？从中国与南亚的原典读到商号账本</a><a href="#library-02">原典导读｜一趟货，谁出了钱，谁赚到钱？</a><a href="#library-03">现代思想读本　怎样为一个问题找到两种解释？</a><h3>实作手册</h3><a href="#guide-01">01　上班为什么容易有收入，难有积累</a><a href="#guide-02">02　第一桶金到底需要多少</a><a href="#guide-03">03　先给自己的劳动重新找价</a><a href="#guide-04">04　找生意，从别人上次花的钱查起</a><a href="#guide-05">05　拆解赚钱视频与真实价格</a><a href="#guide-06">06　八张低成本试单卡</a><a href="#guide-07">07　三笔账决定能不能扩大</a><a href="#guide-08">08　从第一句话到第 30 天</a><a href="#guide-09">09　证据边界与更新方法</a></nav><div id="results" hidden></div></aside>
+<main><article id="book-00"><div class="part">基础课程　 /　01　·　22</div><h1 id="book-00--写在第一课之前-如果重新来过你还剩什么">写在第一课之前　如果重新来过，你还剩什么？</h1>
+<p>一个经营了二十年的商人失去店铺和积蓄。他说，给我十年，我还可以再开一家。</p>
+<p>我们请他做三次思想实验。</p>
+<p>第一次，他回到原来的街道。供货商认得他，让他月底再付款。几个老客户把订金先转过来。第二次，他去一座陌生城市，有经验，没有人给他赊账。第三次，他留在家乡，行业却突然消失。原来的客户还在，已经用不上他的商品了。</p>
+<p>三次都从零存款开始。三次的起点完全不同。</p>
+<p>这也是为什么一本讨论赚钱的书，开头要先问清楚一个人手里究竟有什么。可以延迟支付的货款，旁人愿意采信的承诺，能被别的行业认可的手艺，家里有人可以暂时分担的照护时间，都可能影响他能不能接第一笔订单。有人缺的是其中一样，有人几样都缺。</p>
+<p><strong>本书研究个人和家庭怎样获得赖以生活的收入，怎样把其中一部分变成未来仍然有用的资源，以及遭受损失后怎样重新开始。</strong> 我们以普通劳动者、小经营者和家庭为分析单位。企业年报和古代商业档案都可以进这间教室，前提是说清楚它们能帮这个人回答哪一个问题。</p>
+<h2 id="book-00--一门课的三张表">一门课的三张表</h2>
+<table>
+<thead>
+<tr>
+<th>表</th>
+<th>最少要写什么</th>
+<th>什么事情会改变判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>家底表</td>
+<td>可用现金、能出售的资产、债务、到期日</td>
+<td>钱是借来的，设备难出售，押金要半年后退</td>
+</tr>
+<tr>
+<td>收支表</td>
+<td>过去一个完整周期谁付钱、到账多少、对应哪些支出</td>
+<td>家庭成员无偿帮忙，旺季只有两周</td>
+</tr>
+<tr>
+<td>机会表</td>
+<td>真能换去的岗位、有付款记录的客户、别处认可的能力</td>
+<td>最大客户离开、平台停用、照护时间增加</td>
+</tr>
+</tbody>
+</table>
+<p>第三张表最容易高估。一个人说“我随时能找到月薪八千的工作”，可以继续问：最近一次有公司明确给出这个条件是什么时候？试用期多久？入职多久后能收到第一笔工资？如果答案都是未知，就把这个数字写在“待核实”一栏。</p>
+<h2 id="book-00--为什么要写给同一个人在不同阶段读">为什么要写给同一个人在不同阶段读</h2>
+<p>一个人失业后的第八天，最关心周五之前能不能付房租。三个月后，他开始比较两份工作。又过一年，他发现有人愿意请他按次处理工作中最熟练的那部分任务。到了第五年，他可能有足够的订单，也可能发现稳定任职更符合自己的生活。</p>
+<p>本书用五种处境组织学习。下面描述的是<strong>当前要解决的问题</strong>，并不暗示人人都要一路开公司。</p>
+<ol>
+<li><strong>保住生活。</strong> 下一次可靠到账之前，哪一天最缺钱？</li>
+<li><strong>赢得付款。</strong> 谁已经在为同类结果付钱？凭什么愿意试我一次？</li>
+<li><strong>留下结余。</strong> 把不定期支出和全部工时补回去，还多出什么？</li>
+<li><strong>积累能力和权利。</strong> 这次劳动结束以后，下一次还能用上什么？收益归谁？</li>
+<li><strong>经得住中断。</strong> 失去主要客户、岗位或设备以后，剩下的资源可以维持多久？</li>
+</ol>
+<p>人在这些处境之间会往返。长期照护、拥抱家庭生活、转向更低风险的工作，都可能是审慎的选择。财富只是本书观察生活的一个维度。</p>
+<h2 id="book-00--页边的字母是什么意思">页边的字母是什么意思？</h2>
+<p>原典证明某种思想有出处，史料证明一笔交易或一项安排留有记录，统计和研究各有自己的样本。本书给行动建议另作标记。<strong>A</strong> 代表有直接而较强的因果证据，限于所研究的人群和指标。<strong>B</strong> 代表可核查的系统观察或较接近的比较。<strong>C</strong> 代表个案、间接类比或实践者意见。<strong>D</strong> 代表编者拟定、等待检验的行动。<strong>条件推导</strong>只保证前提成立时的算术与逻辑，不能证明前提会发生。</p>
+<p>凡没有另标等级的访谈、试单、停手线和练习都按 D 读。文中时间与成本是预算，收益优先写成读者能核验的结果。历史价格、模拟收入、真实到手金额各有标签。借用上百年前的道理，不会自动提高今天行动的证据等级。</p>
+<h2 id="book-00--怎样读本书">怎样读本书</h2>
+<p>急着解决眼前问题，可以从实作手册的四周现金表开始。想弄清理论，从第一章的三类前提往下读。对古籍有兴趣，从原典读本里的一笔真实合同开始，再回来看现代分成合同的分母。每一条路径都要回到一件具体的事上。</p>
+<p><strong>开卷练习｜D，约 15 分钟，0 元。</strong> 在纸上写下“明天失去主要收入，我能立刻用的东西”。把每一项分入可以立刻支付、可以在一周内核实、仍是假设三栏。收获是一张起点清单。不要把通讯录人数按金钱估值，不需要公开自己的账单。</p>
+<p>最后，在纸背面写下你不愿为挣钱而放弃的一件事。往后每当我们教你比较两种选择，都把这条约束带上。</p></article><article id="book-01"><div class="part">基础课程　 /　02　·　22</div><h1 id="book-01--第一章-什么可以当作公理">第一章　什么可以当作公理？</h1>
+<p>一个摊主说：“东西卖得越多，赚得越多。”另一个人说：“我上个月就是因为单太多，差点发不出工资。”</p>
+<p>两人都可能说了真话。前一个人在说<strong>每卖一件增加多少利润</strong>，后一个人在说<strong>钱来不来得及到账</strong>。想把经验变成学问，第一步是让一句话只回答一个可以检查的问题。</p>
+<h2 id="book-01--1-先把尺子做好">1　先把尺子做好</h2>
+<p>本书把“公理”一词留给模型公开采用的最小前提。会计关系可以按定义查账，条件命题可以推导，关于人怎样行动的陈述要拿观察来检验。再古老、再常见的说法也要分清这几类。</p>
+<table>
+<thead>
+<tr>
+<th>编号与前提</th>
+<th>在本书中怎样使用</th>
+<th>什么时候要改模型</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P1 有限资源</td>
+<td>考察期内至少有一种稀缺资源。花掉它，可能挤掉另一种可行用途</td>
+<td>有闲置时间、可同时处理两件事时，先辨认哪一项真的稀缺</td>
+</tr>
+<tr>
+<td>P2 时间顺序</td>
+<td>到期支付要靠那一刻能用的资源。未来回款若能提前变现，另计条件和代价</td>
+<td>可以协商延期、获得预付款时要重排日期</td>
+</tr>
+<tr>
+<td>P3 信息有限</td>
+<td>作决定时，未来销量、成本或到账日可能不止一个结果</td>
+<td>已锁定的价格仍可固定，其余变量分别讨论</td>
+</tr>
+</tbody>
+</table>
+<p>这三条是本书的建模约定。它们分别衔接<a href="https://www.cengage.com/resource_uploads/downloads/0324236956_122427.pdf" rel="noopener noreferrer" target="_blank">曼昆第一章的取舍与边际分析</a>、下章的逐日现金恒等式和<a href="https://www.econlib.org/library/Knight/knRUP.html?chapter_num=3" rel="noopener noreferrer" target="_blank">奈特对可测风险与不确定性的区分</a>。这些概念来源和编者的推导不能混为一谈。</p>
+<h2 id="book-01--2-五条能推出去也能被检查的结论">2　五条能推出去、也能被检查的结论</h2>
+<p><strong>T1　比较选择时，代价取决于实际能做的另一件事。</strong> 当 A、B 互斥，收益都用同一期间的净额表示，选择 A 相对 B 多出的金额是 A 的净额减 B 的净额。多个备选项要取可兼容的最佳组合。两份同时进行不了的工作不能把工资加起来当作放弃的收入。没有可靠替代岗位时，每小时想赚 30 元是一项目标，无法证明休息一小时就损失 30 元。</p>
+<p><strong>T2　最低启动现金由最大的累计缺口决定。</strong> 这从 P2 与现金恒等式直接推出，下一章给完整证明。它比第一天的成本可能高很多，也可能低于整个项目的总支出。</p>
+<p><strong>T3　增加销量要看增量。</strong> 多接一单带来收入 p，全部新增成本为 c，当期结余变化就是 p−c。只在没有额外连带收益、退款、挤占其他订单等遗漏项时，这一步才算完整。若第 101 单需要临时再租一辆车，不能沿用前 100 单的平均成本。</p>
+<p><strong>T4　达到目标收入，需要同时满足需求、工时和资金。</strong> 若每单都用 h 小时，扣除公共工时后还剩 T 小时，真正愿意付钱的订单有 D 个，则交付量不超过 D 和向下取整的 T÷h 中较小者。若要先垫付货款，还需逐日满足 T2。三个限制各自都可能让一个看起来盈利的方案做不成。</p>
+<p><strong>T5　有多种未来时，算得出临界概率，未必知道真实概率。</strong> 在只比较平均金额、两种结果分别为 H、L，确定替代收入为 S，且 H&gt;S&gt;L 时，等待的平均金额高于替代收入，要求 pH＋(1−p)L&gt;S。移项得 p&gt;(S−L)÷(H−L)。若判断错误会令家庭无法履行必要支付，还要把无法承受的结果单独列出。第五章会算给你看。</p>
+<h2 id="book-01--3-四句常听到的话经得起什么检验">3　四句常听到的话，经得起什么检验？</h2>
+<table>
+<thead>
+<tr>
+<th>说法</th>
+<th>放在教材哪里</th>
+<th>能够改变结论的证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>人都逐利</td>
+<td>关于行为的假说</td>
+<td>同样报酬下，人们是否系统地偏好稳定、尊重或时间自主？若把任何选择都解释成逐利，就无法检验</td>
+</tr>
+<tr>
+<td>勤劳就能致富</td>
+<td>关于劳动、报酬和积累的联合假说</td>
+<td>计时、计件、固定月薪的收益如何随工时变化？疾病、照护和物价会改变多少结余？</td>
+</tr>
+<tr>
+<td>价格跌多了必然反弹</td>
+<td>关于供需恢复的经验假说</td>
+<td>产品被替代、买方消失时，即使价格很低也可能无人再买</td>
+</tr>
+<tr>
+<td>赚钱不应靠欺骗</td>
+<td>本书的伦理原则</td>
+<td>即便隐瞒缺陷在一笔买卖里有利，原则仍约束行为。它不需要伪装成利润最大化定律</td>
+</tr>
+</tbody>
+</table>
+<h2 id="book-01--4-如何反驳自己的好主意">4　如何反驳自己的好主意</h2>
+<p>假设你觉得“给客户看一份完成样品，成交率会提高”。把同一规格报价按事先确定的顺序，分别提供普通说明和带样品说明，尽量使两类客户的来源和时间相近。记录询价人数、实际付款人数、退款、制作样品的时间。只听成交客户的反馈，无法知道多少人看过以后离开。</p>
+<p><strong>D 级课堂练习｜设计约 20 分钟，0 元。</strong> 写出你最相信的一条赚钱经验，补齐适用对象、比较对象、观察期、衡量单位、会使你改口的证据五项。结果是一条可以试验的假说。样本少、客户来源不同或两种报价差别太多时，保留描述，暂缓因果结论。</p>
+<p><strong>习题。</strong> 一位师傅多干两小时，完成了需要返工的第三单。客户支付 120 元，来回车费 30 元，材料 40 元，第二天另花一小时修补。若这三小时原可确定地赚 60 元，增量是多少？若第二天根本没有其他工作呢？</p>
+<p><strong>答案。</strong> 现金多出 50 元。第一种情形相对替代工作少 10 元。第二种情形要重新查两小时能换什么；若只能均匀按每小时 20 元接两小时，比较后多 10 元。若替代工作必须一次做满三小时，就得重新确定它是否可行。</p></article><article id="book-02"><div class="part">基础课程　 /　03　·　22</div><h1 id="book-02--第二章-一个月赚了钱为什么周五还会断钱">第二章　一个月赚了钱，为什么周五还会断钱？</h1>
+<p>星期一，印刷店接到一笔 1,800 元的订单。纸和墨要先付 800 元，外协装订下周一再付 500 元。客户说，十五天后验收结清。老板手里只有 900 元。</p>
+<p>这单的收支差是 500 元。可第二笔钱还没支付，店已经要去找人借钱了。把日期擦掉，看不出这家店出了什么问题。</p>
+<h2 id="book-02--1-数仓里的麦子还是数经过仓门的麦子">1　数仓里的麦子，还是数经过仓门的麦子？</h2>
+<p><a href="https://www.econlib.org/library/YPDBooks/Fisher/fshPPM.html?chapter_num=5" rel="noopener noreferrer" target="_blank">欧文·费雪《货币的购买力》关于存量与流量的一节</a>用磨坊里的小麦说明差别。仓库今天有多少小麦，单位是斤。每星期进多少小麦，单位是斤／周。两者能联系起来，不能直接互换。</p>
+<p>家庭月收入是流量，今天能用的余额是存量。房子能增加家庭净资产，却未必来得及支付今天的账单。贷款到账会增加手中现金，同一时刻也增加负债。把自己的两张卡互转一遍，两个账户各有一条流水，家庭总收入没有变。</p>
+<p><strong>三个定义。</strong> 在同一边界与计价时点，净资产等于资产估值减负债。一个期间的现金净变动等于实际流入减实际流出。已履约的销售收入扣掉相应成本费用才谈得上利润。以下简化订单忽略税、设备损耗和老板工时，故只称收支差。</p>
+<h2 id="book-02--2-把一张发票拆成三个日期">2　把一张发票拆成三个日期</h2>
+<table>
+<thead>
+<tr>
+<th>时点</th>
+<th style="text-align: right;">实际变化</th>
+<th style="text-align: right;">从零起算的累计变化</th>
+<th style="text-align: right;">手头原有 900 元时</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>开工</td>
+<td style="text-align: right;">−800</td>
+<td style="text-align: right;">−800</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr>
+<td>第 7 天</td>
+<td style="text-align: right;">−500</td>
+<td style="text-align: right;">−1,300</td>
+<td style="text-align: right;">−400</td>
+</tr>
+<tr>
+<td>第 15 天</td>
+<td style="text-align: right;">＋1,800</td>
+<td style="text-align: right;">＋500</td>
+<td style="text-align: right;">1,400</td>
+</tr>
+</tbody>
+</table>
+<p>表中的负数标出尚无资金安排的缺口。若不能欠付或融资，原方案走不到最后一行。</p>
+<p>用 B 表示起始现金，R(t) 是截至 t 的累计到账，C(t) 是截至 t 的累计支付。每一个时点都必须满足 B＋R(t)−C(t)≥0。把每一行需要的 B 写出来，再取最大值。</p>
+<blockquote>
+<p><strong>最低启动现金＝所有时点累计支出减累计收入的最大值，最低按零。</strong></p>
+</blockquote>
+<p>同一天上午付款，下午收钱，也要分成两行。有了这条规则，就能看懂预付款的真正作用。客户开工前先付 600 元，尾款变为 1,200 元。最大缺口从 1,300 元变成 700 元，总收入仍是 1,800 元。履约条件、取消和退款责任还要另外安排。</p>
+<h2 id="book-02--3-现实中有人统计这种等待吗">3　现实中有人统计这种等待吗？</h2>
+<p>国家统计局公布，2025 年末，全国规模以上工业企业的应收账款平均回收期是 <strong>67.9 天</strong>，比上年末增加 3.6 天。统计说明采用平均应收账款与营业收入换算天数。它是一个比率，无法据此断定某位客户承诺的付款日期，更不能把它当成小印刷店默认的合同账期。<a href="https://www.stats.gov.cn/sj/zxfbhjd/202601/t20260127_1962382.html" rel="noopener noreferrer" target="_blank">来源与指标公式</a></p>
+<p>这个数字在这里承担一个有限的任务：提醒读者“卖出以后等多久”有独立的统计口径。拿自己的订单来验证，要同时记交货日、合同到期日、实际收款日。交货后第 30 天到账和逾期 30 天是两件事。</p>
+<h2 id="book-02--4-第一桶金有三种用途">4　第一桶金有三种用途</h2>
+<p>设家庭必要支出每月 3,500 元，换工作需要两个月，入职后再等一个月发薪。三个月没有其他收入，生活部分需 10,500 元。若同一时期另有一笔 3,000 元的必要支出，合计 13,500 元。拥有可用存款 15,000 元的人，按这个情景最多剩 1,500 元可另行安排。</p>
+<p>如果店铺在这段时间也要垫资，最准确的算法是把两张收付日历合并后再取缺口峰值。简单地把各自最大缺口相加，可能过于保守。生活钱、履约周转钱、可以完全损失的试验钱不能重复计算。保留多少缓冲取决于家庭的选择和情景，文中没有统一的月数。</p>
+<p><strong>课堂练习｜条件推导，约 20 分钟，0 元。</strong> 把印刷订单与第 10 天要支付的 700 元房租放在同一张表。问在客户已预付 600 元的情况下，900 元存款是否够用？把尾款延至第 30 天，期间如果没有其他收付，缺口大小是否改变？</p>
+<p><strong>答案。</strong> 第 10 天需有 1,400 元起始现金，仍缺 500 元。若其余不变，推迟尾款不增加缺口峰值，却延长了缺钱的时间。这也是为什么现金表要有日期。若现实中还要吃饭和交通，就应把新增支出补回去再计算。</p></article><article id="book-03"><div class="part">基础课程　 /　04　·　22</div><h1 id="book-03--第三章-能力证明和报酬是三件事">第三章　能力、证明和报酬，是三件事</h1>
+<p>小周把门店的排班从三小时缩短到半小时。店长很高兴。下个月的工资条没有变化。</p>
+<p>这段虚构经历里，先要查三件事。新表有没有真的减少经理和店员的总工时？别的店主能不能看出他的本事？现有薪酬办法有没有一条把这份节省分给小周？回答一个问题，不能自动回答另外两个。</p>
+<h2 id="book-03--1-工资在居民收入里占多少">1　工资在居民收入里占多少？</h2>
+<p><a href="https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962321.html" rel="noopener noreferrer" target="_blank">国家统计局 2025 年居民收支调查</a>按全国约 16 万户抽样资料推算。全年全国居民人均可支配收入 43,377 元，中位数 36,231 元。人均工资性收入 24,555 元，占可支配收入的 56.6%。这些数以居民为范围，包含没有工资的人。</p>
+<p><a href="https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html" rel="noopener noreferrer" target="_blank">同年城镇单位工资调查</a>则报告城镇私营单位就业人员年平均工资 71,590 元。这里是就业人员的税前工资口径，不能拿来和上一段的所有居民人均到手钱直接比较。</p>
+<p><strong>能得出的判断</strong>是工资在全体居民可支配收入中占很大部分。两张表都没有跟踪同一个人辞职开店前后的净资产变化。若有人据此断言“打工永远存不下钱”或“上班一定比创业好”，他回答了资料没有问过的问题。</p>
+<h2 id="book-03--2-同一张证书可能通过两条路发挥作用">2　同一张证书，可能通过两条路发挥作用</h2>
+<p><a href="https://www.nber.org/books-and-chapters/human-capital-theoretical-and-empirical-analysis-special-reference-education-first-edition" rel="noopener noreferrer" target="_blank">贝克尔《人力资本》第一部分</a>讨论教育、在职训练等投入怎样影响生产能力与收入。<a href="https://www.nobelprize.org/uploads/2018/06/spence-lecture.pdf" rel="noopener noreferrer" target="_blank">斯彭斯的诺贝尔奖演讲</a>回顾了信息不对称下的信号理论。两种解释可以同时成立。</p>
+<p>把同一份排班任务交给小周，培训前后看用时、错班次数和别人接手的难易，测的是能力。让两名没有见过他的店长分别看“上过培训班”和“一张匿名化样表加三处差错说明”，记录他们还需要什么证据，测的是别人怎样了解他的能力。两个店长的意见只适合改样品，不能代表整个劳动力市场。</p>
+<p>报酬还取决于谈判与分配。<a href="https://www.gutenberg.org/files/3300/3300-h/3300-h" rel="noopener noreferrer" target="_blank">斯密《国富论》第一篇第八章</a>讨论劳资双方在工资协商上的不同处境。今天，一项改进可能体现在奖金、更多任务、保住工作、离职后的新报价，甚至完全没有个人回报。要把这些结果逐一记下。</p>
+<h2 id="book-03--3-真实研究里的两种变快">3　真实研究里的两种“变快”</h2>
+<p><strong>中国呼叫中心的随机实验。</strong> 携程愿意居家工作的合资格呼叫中心员工被随机分配到不同地点，观察九个月。研究报告居家组绩效高约 13%，约 9% 来自每班实际工作的分钟数增加，约 4% 来自每分钟处理量增加。同时还观察到离职下降，以及在控制绩效后晋升率较低。这是特定岗位、志愿者与工作安排下的结果。<a href="https://www.nber.org/papers/w18871" rel="noopener noreferrer" target="_blank">Bloom 等，研究摘要与正式出版信息</a></p>
+<p><strong>AI 辅助客服的分期上线研究。</strong> Brynjolfsson、Li、Raymond 在 2025 年《经济学季刊》发表的版本分析 5,172 名客服人员。工具上线后，平均每小时解决的问题数量提高约 15%，不同经验人群差别明显。<a href="https://academic.oup.com/qje/article/140/2/889/7990658" rel="noopener noreferrer" target="_blank">正式论文，摘要与第三至第四部分</a>；<a href="https://www.nber.org/papers/w31161" rel="noopener noreferrer" target="_blank">较早的工作论文</a>用 5,179 人、14%。两组数字属于同一研究的不同版本，不能当成两次独立验证。</p>
+<p>把这两篇文章放在一起，可以发现“变快”至少要拆成实际工作时间、单位时间产出、成功解决率和个人报酬。不同研究的百分比不能相加。尤其不能把客服的处理量增幅直接写成你的涨薪幅度。</p>
+<p><strong>有没有直接比较效率和工资的研究？</strong> 有。<a href="https://www.nber.org/papers/w24313" rel="noopener noreferrer" target="_blank">Adhvaryu、Kala 与 Nyshadham 的印度服装厂研究，NBER 工作论文 24313 摘要</a>在同一项在职培训中报告，培训结束后接受培训的女工生产率比对照组高约 20%，工资增幅约 0.5%。这里按所链接的工作论文版本记录。它直接说明两项指标在这个情境中差距很大，不能把它变成各国企业的固定分成系数。</p>
+<h2 id="book-03--4-改变收入的三次小试验">4　改变收入的三次小试验</h2>
+<p>以下为 D 级练习，成本按已有工具估计，预期收获都可以直接检查。用虚构资料或获准使用的资料完成，勿将客户信息交给外部工具。</p>
+<table>
+<thead>
+<tr>
+<th>要检验的事</th>
+<th>做法和成本</th>
+<th>拿到什么，何时停止</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>技能有无变化</td>
+<td>用难度相近的练习任务交替尝试新旧方法，约 90 分钟，0 元</td>
+<td>记录验收通过的件数、返工和总时间。若差错增多，先查错误</td>
+</tr>
+<tr>
+<td>外部是否认可</td>
+<td>做一份可复核样品，请两位愿意交流的用人方评价，约 2 小时，0 元</td>
+<td>得到缺失条件。没有明确反馈就保留未知</td>
+</tr>
+<tr>
+<td>谁会支付增量</td>
+<td>在接受新职责前，询问验收人、指标、复盘日和报酬方式，约 20 分钟，0 元</td>
+<td>拿到可核实约定；未承诺的奖金不进月预算</td>
+</tr>
+</tbody>
+</table>
+<p><strong>课后题。</strong> 老岗位到手 6,000、相关开销 400、每月含通勤 200 小时。新岗位对应是 7,200、1,000、250 小时。新岗位每月多留 600 元，新增时间每小时换回 12 元。若新岗位还需要额外支付每月 700 元托管费，净增量变成负 100 元。若托管原本就要付，两边应同时扣除。学会辨认“因这次决定而新增”的支出，比背时薪公式更重要。</p></article><article id="book-04"><div class="part">基础课程　 /　05　·　22</div><h1 id="book-04--第四章-穷人翻身究竟缺什么">第四章　穷人翻身究竟缺什么？</h1>
+<p><strong>这一课要学会判断，眼前这件事究竟卡在哪一步。</strong></p>
+<p>印度西孟加拉邦，一项扶贫计划给生活困难的家庭提供选择。可以领两头牛、四只羊、一头牛加两只羊，也可以领一批做小生意的存货。实际参加的家庭里，约 82% 选了牲畜。</p>
+<p>如果你是研究者，十年后回村，会先去数牛羊吗？</p>
+<p>这样做可能会错过很重要的变化。后来，有的家庭收入增长来自家人去外地找到了报酬更高的工作。研究者提出了一种可能的解释。去外地干活也要先垫路费、安顿生活，手里有一点余力，能选的工作就多了。研究记录了收入来源和迁移的变化，至于每户究竟靠哪一笔钱跨过门槛，无法从这项试验单独认定。<a href="https://www.povertyactionlab.org/sites/default/files/research-paper/working-paper_92_Long-Term-Effects-of-TUP_India_March2021_4.pdf" rel="noopener noreferrer" target="_blank">班纳吉、迪弗洛、夏尔马，2021，研究设计与机制分析</a></p>
+<p>这也给“第一桶金”换了一个问法。先说出哪件值得做的事今天做不到，再算需要多少钱。<strong>买工具的钱、等第一笔工资的钱、做错后还能重新开始的钱，各有用途。</strong></p>
+<h2 id="book-04--一同时补上几个缺口结果会怎样">一、同时补上几个缺口，结果会怎样？</h2>
+<p>假设送给一个人一件工具。他可能从来没用过，家里又等着买米。哪怕工具长期有用，今天先卖掉它也可能是合理的决定。只看他有没有留下工具，很难判断他缺少什么。</p>
+<p>2015 年，班纳吉等人在《科学》发表了六地随机试验的合并研究。研究覆盖埃塞俄比亚、加纳、洪都拉斯、印度、巴基斯坦和秘鲁，共涉及 10,495 户。项目按当地条件提供生产性资产、培训、持续辅导、生活支持及储蓄等服务，各地组合有差异。研究在符合条件的家庭中随机分配项目机会或比较条件。</p>
+<table>
+<thead>
+<tr>
+<th>观察时间</th>
+<th style="text-align: right;">取得项目机会的家庭相对比较组</th>
+<th>指标是什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>转交资产约两年后</td>
+<td style="text-align: right;">高 5.8%</td>
+<td>家庭人均消费</td>
+</tr>
+<tr>
+<td>转交资产约三年后</td>
+<td style="text-align: right;">高 4.9%</td>
+<td>家庭人均消费</td>
+</tr>
+</tbody>
+</table>
+<p>数字来自 <a href="https://www.povertyactionlab.org/sites/default/files/publication/building-stable-livelihoods_2.16.18.pdf#page=6" rel="noopener noreferrer" target="_blank">J-PAL 与 IPA 研究简报第 6 页</a>的六地合并估计。简报还介绍了孟加拉国的一项独立研究，表中未将其计入。试验设计见<a href="https://www.science.org/doi/10.1126/science.1260799" rel="noopener noreferrer" target="_blank">《科学》原论文</a>。</p>
+<p>注意分母。这里比较的是同一时点的两组家庭，不能把两个百分数相加当成三年累计回报。也不能把消费改善说成开店利润率。多个条件一起改变，平均生活水平确有改善，但这组数据分不出其中多少归功于牲畜、生活补助或辅导。</p>
+<h2 id="book-04--二十年后要和谁比">二、十年后，要和谁比？</h2>
+<p>开头的印度案例就是上面六地中的一地。<strong>它提供了更长的观察期，不能再算一次独立重复。</strong></p>
+<p>在 120 个村落片区，978 户符合项目条件，514 户随机获得机会，实际只有 266 户接受。研究者仍按最初分配来比较，保留了那些拒绝参加的人。否则，主动接受项目的家庭可能本来就具备其他优势。</p>
+<p>第十年，获得机会一组的消费指标约高 <strong>0.6 个标准差</strong>，收入指标约高 <strong>0.3 个标准差</strong>。这是按样本离散程度衡量的差距，不能读成消费多了 60%、收入多了 30%。研究者还观察到，比较组的生活在这十年间同样有明显改善。把参加者今天和十年前的全部差距都记在项目头上，会多算一笔。<a href="https://pubs.aeaweb.org/doi/10.1257/aeri.20200667" rel="noopener noreferrer" target="_blank">《美国经济评论·洞见》发表版，2021 年第 3 卷第 4 期</a></p>
+<p><strong>读者的难题</strong>　学完剪辑后月收入涨了 800 元，恰好同一时期所在行业涨薪、自己加了夜班。要估计课程带来的增量，至少还想知道没上课的同岗位同事涨了多少、自己新增多少工时、有没有人单独为新技能付过钱。这个比较能帮助排查原因，无法复制随机试验。</p>
+<h2 id="book-04--三单独把钱交到手里能领先多久">三、单独把钱交到手里，能领先多久？</h2>
+<p>乌干达的青年机会计划把钱发给申请从事技能型工作的青年小组。2008 年，535 个合格小组中，265 个被随机抽中，抽中组按人均约 400 美元获得小组资助，主要用于工具和培训。其余合格申请者给出了一个很好的参照。大家都曾主动申请，差别在于有没有抽中。</p>
+<ul>
+<li>按抽签分组比较，第四年抽中组的劳动收入比比较组高 <strong>38%</strong>。</li>
+<li>第九年，两组的就业、劳动收入和消费水平已趋近。未抽中者也通过经营和零工等途径增加了收入。</li>
+</ul>
+<p>这两句话可以同时成立。一个人提前几年买得起工具、少挨几年穷，本身就有价值。只看第四年，会把领先误判为永久。只看第九年，又可能忽略了较早阶段的好处。<a href="https://chrisblattman.com/documents/research/2018.UGANDAVOTER_RESTAT.pdf" rel="noopener noreferrer" target="_blank">项目抽签记录与资助细节</a> · <a href="https://doi.org/10.1257/aeri.20190224" rel="noopener noreferrer" target="_blank">布拉特曼、菲亚拉、马丁内斯，2020 年九年追踪</a></p>
+<p>印度和乌干达的对象、劳动力市场、筛选规则与扶持方式都不同。把两个国家的结果放在一起，不能证明印度项目中多出某一个环节就能让效果持久。</p>
+<h2 id="book-04--四如果给的是贷款会怎样">四、如果给的是贷款，会怎样？</h2>
+<p>在印度海得拉巴，研究者观察约 6,850 户家庭，104 个社区随机分为两组。52 个社区较早引进一家小额信贷机构，另 52 个作为比较。约一年半后，按是否向任一小额信贷机构借款，较早引入地区为 26.7%，比较区为 18.3%，相差 <strong>8.4 个百分点</strong>。小企业投资增加，部分原有企业利润改善，家庭总消费却未出现统计上显著的增加。后来比较区也逐步获得贷款机会，此时比的是早晚和累积使用差异。</p>
+<p>研究随机分配的是<strong>社区较早获得服务的机会</strong>。若把实际借钱的人挑出来和没借的人比较，原有生意、经验和资金紧张程度都会混进结果。研究也无法替某一户家庭判定能否按时偿还。<a href="https://www.aeaweb.org/articles?id=10.1257%2Fapp.20130533" rel="noopener noreferrer" target="_blank">班纳吉等，2015 年原论文</a> · <a href="https://www.povertyactionlab.org/evaluation/measuring-impact-microfinance-hyderabad-india" rel="noopener noreferrer" target="_blank">J-PAL 样本、时间与经营结果说明</a></p>
+<p><a href="https://dl.tufts.edu/pdfjs/full?file=..%2Fdownloads%2Fvm40z4978" rel="noopener noreferrer" target="_blank">期刊版存档，第 23–24 页</a></p>
+<p><strong>查证提示。</strong> <a href="https://www.nber.org/system/files/working_papers/w18950/w18950.pdf#page=2" rel="noopener noreferrer" target="_blank">2013 年工作论文</a>摘要写的是 8.8 个百分点，这里采用 2015 年正式版摘要的 8.4 个百分点。</p>
+<h2 id="book-04--五回到中国电商进村后谁先得到好处">五、回到中国，电商进村后，谁先得到好处？</h2>
+<p>对想卖家乡产品的人，身边出现一家电商服务站意味着什么？买东西更方便，和把东西卖到外地，可能是两门不同的生意。</p>
+<p>Couture、Faber、Gu 与 Liu 在安徽、河南、贵州的 8 个县做了一次村级随机试验。2015 年底至 2016 年初，基线每村调查 28 户，约一年后再次调查，末次还增抽站点附近的家庭。100 个村中，60 个随机分到计划实施组，40 个作比较。项目真正落地的分别有 38 个村和 5 个村，这 100 个村中有 4 个村缺少末次调查资料。把“计划引进”和“真正开起来”分开记录，是读懂这篇论文的关键。</p>
+<p>按最初分组估计，家庭月人均名义收入的组间差异为 <strong>−7.86 元</strong>，按村聚类的标准误约 <strong>70.78 元</strong>。估计误差远大于这个差异，不能据此说电商让农民少赚了钱，同样缺乏普遍增收的有力证据。另看原先没有商业快递的村庄，作者用消费模型估计，按抽样权重调整后，当地家庭购买零售消费品的生活成本平均下降约 <strong>0.73%</strong>。其中曾使用新渠道的家庭约占 <strong>15%</strong>，这部分家庭的降幅约为 <strong>4.72%</strong>。节省的钱有价值，但不能把它写成所有农户的收入增幅。</p>
+<p><a href="https://pubs.aeaweb.org/doi/10.1257/aeri.20190382" rel="noopener noreferrer" target="_blank">《美国经济评论·洞见》2021 年原论文</a> · <a href="https://www.lizhiliu.com/uploads/6/0/9/8/60987819/ecommerce_cfgl.pdf" rel="noopener noreferrer" target="_blank">作者公开全文，见第 38–39 页、表 1 的 B 部分与表 3</a></p>
+<p>这项研究有明确的年代、地区与项目范围。它不能替今天的直播卖家估算利润。对一个准备卖蜂蜜的人，真正缺的也许是稳定的零售订单、能控制破损的包装或可信的质量证明。通了快递，只解答了“能否运出去”这一问。</p>
+<h2 id="book-04--六把缺钱拆成几件可以验证的事情">六、把“缺钱”拆成几件可以验证的事情</h2>
+<p><strong>课堂演算，以下金额均为假设。</strong> 一名工人月底有 1,000 元可动用，两个机会都不要求购买设备。甲每月到手 5,500 元，第一笔工资在第 30 天到账，上岗前路费和安顿花 800 元，每天必要生活支出 50 元。乙每周到手 1,000 元，第 7 天第一次结算，无前期开销，生活费相同。两边都是当天先付生活费再发工资。</p>
+<table>
+<thead>
+<tr>
+<th>检查项</th>
+<th style="text-align: right;">甲</th>
+<th style="text-align: right;">乙</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>首笔工资前至少要有</td>
+<td style="text-align: right;">800＋30×50＝2,300 元</td>
+<td style="text-align: right;">7×50＝350 元</td>
+</tr>
+<tr>
+<td>现有资金与最低需要之差</td>
+<td style="text-align: right;">缺 1,300 元</td>
+<td style="text-align: right;">余 650 元</td>
+</tr>
+<tr>
+<td>若第一笔工资晚一周</td>
+<td style="text-align: right;">缺 1,650 元</td>
+<td style="text-align: right;">余 300 元</td>
+</tr>
+</tbody>
+</table>
+<p>甲的工资高，第一关却是能不能撑到发薪日。如果甲能在第 3 天付一笔 1,300 元的工资预支，且月底从工资里扣回，那么第 3 天付完生活费还剩 50 元，收到预支后又能支付余下 27 天的必需开销。第 30 天发余款前余额恰好为零，任何额外开销都会打破这个安排。若同一笔钱要等到第 7 天才给，余额在第 5 天已经为负。<strong>同样的金额，差几天到账，能选的工作就会变。</strong></p>
+<h3 id="book-04--读者练习-你缺哪一项条件">读者练习　你缺哪一项条件？</h3>
+<p>以下是编者设计的练习。A 表示原试验提供了较强的直接因果证据，限其研究人群、干预和指标。D 表示有待验证的行动建议。把试验改编成练习后，不能沿用原研究的 A 级。算式按题设核验。</p>
+<table>
+<thead>
+<tr>
+<th>练习</th>
+<th>预计成本</th>
+<th>能拿到的结果</th>
+<th>依据与边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>画出下一份工作从出发到领钱的逐日余额，再推迟七天重算</td>
+<td>20 分钟，0 元</td>
+<td>找到第一次缺钱的日期和金额</td>
+<td>条件推导。七天是压力测试设定</td>
+</tr>
+<tr>
+<td>对同一笔周转缺口，分别询问更早结算、由客户备料是否可行</td>
+<td>30 分钟，线上 0 元</td>
+<td>看能否改变到账时间或垫付额</td>
+<td>D。未确认的承诺不入账</td>
+</tr>
+<tr>
+<td>想卖家乡产品时，找三位最近买过同类货的人，问实际买价、规格和复购时间</td>
+<td>约 1 小时，线上 0 元</td>
+<td>初步区分有渠道和有买家</td>
+<td>D。三次访谈不能预测销量</td>
+</tr>
+<tr>
+<td>在试单前写下“我若不接这一单，会做什么”，完工后按相同时间比较</td>
+<td>15 分钟，0 元</td>
+<td>找到最现实的替代收入与失去的休息时间</td>
+<td>D。没有可接的替代工作时，目标工资不能当作已经失去的收入</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结课题。</strong> 朋友说自己得到一笔资助后收入增长了 30%，足以证明“给钱就会翻身”。还缺什么证据？</p>
+<p>先看同一时期、相近起点、没有拿到资助的人过得怎样。再看增长的是流水、劳动收入、净利润还是家庭消费。最后看过了几年差距还在不在，投入是否还包括培训、客户或生活支持。只有把这几件事分开，才知道这笔钱究竟改变了什么。</p></article><article id="book-05"><div class="part">基础课程　 /　06　·　22</div><h1 id="book-05--第五章-贱到什么程度才值得买">第五章　贱到什么程度才值得买？</h1>
+<p><a href="https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7129" rel="noopener noreferrer" target="_blank">《史记·货殖列传》</a>把“贵出如粪土，贱取如珠玉”记在计然的言论之中。同一段还讨论货物是否完好、会否腐败和资金流动。把后半句单独摘走，刚好漏掉了决定小商贩能否活下来的限制。</p>
+<h2 id="book-05--1-进价由哪几个数决定">1　进价由哪几个数决定？</h2>
+<p><strong>一道进货题。</strong> 以下都是教学假设。周六卖货，整批 100 件，每件报价 6 元，零售 12 元，成交一件另花包装费 1 元。卖不掉的每件回收 2 元。交通摊费 100 元。自己干 8 小时，把每小时 25 元作为放弃其他工作的代价。所有货款和摊费先付，包装随销售支付。</p>
+<p>如果卖出 q 件，卖货与清货合计得到 11q＋2(100－q)。扣掉摊费与自己的时间后，还能用于进货的钱是 9q－100。由此得到：</p>
+<p><strong>每件最高可接受进价＝(9q－100)÷100。</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">卖出数量</th>
+<th style="text-align: right;">最高进价</th>
+<th style="text-align: right;">按 6 元进货的现金余款</th>
+<th style="text-align: right;">再扣本人时间价值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">3.50</td>
+<td style="text-align: right;">−50</td>
+<td style="text-align: right;">−250</td>
+</tr>
+<tr>
+<td style="text-align: right;">70</td>
+<td style="text-align: right;">5.30</td>
+<td style="text-align: right;">130</td>
+<td style="text-align: right;">−70</td>
+</tr>
+<tr>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">6.20</td>
+<td style="text-align: right;">220</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">7.10</td>
+<td style="text-align: right;">310</td>
+<td style="text-align: right;">110</td>
+</tr>
+</tbody>
+</table><form id="stock"><small>课堂演算　/　仅在本机计算</small>
+<h3>这一批货，可以进吗？</h3><p>每批 100 件，零售 12 元。每卖一件付 1 元包装，固定支出 100 元，工作 8 小时。</p><div class="fields"><label>进价（元）<input type="number" required min="0" max="1000000000" step="0.01" value="6"></label><label>销量（件）<input type="number" required min="0" max="100" step="1" value="70"></label><label>回收价（元）<input type="number" required min="0" max="10" step="0.01" value="2"></label><label>目标时薪（元）<input type="number" required min="0" max="1000000000" step="0.01" value="25"></label><label>可用现金（元）<input type="number" required min="0" max="1000000000" step="0.01" value="500"></label></div>
+<output aria-live="polite"></output><button type="reset">恢复例题</button></form>
+<p>报价 6 元，至少要卖 56 件才不亏现金，卖 78 件才达到目标工钱。若回收商临时不收货，后一条线升到 82 件。若只能拿出 500 元，先付的 700 元已经超过可用现金。三种拒绝理由各有自己的数字。</p>
+<h2 id="book-05--2-贵到什么时候卖">2　贵到什么时候卖？</h2>
+<p>现在有人愿意整批按净价每件 7 元接走。等一周，假设有机会收到净价 9 元，也可能只剩 4 元，另付每件保管费 0.50 元。暂忽略利息，按平均金额比较，等待的期望净价为 9p＋4(1－p)－0.5。要高于 7 元，涨价概率 p 必须超过 70%。这里的 70% 是所需条件。题目没有提供真实概率。若下周必须支付房租，低价情形足以让家庭断钱，平均金额也不足以决定是否等。</p>
+<p><strong>反例。</strong> 老款配件因设备停产而永久失去客户，过去价格再高也无法支撑今天的卖价。所谓周期逆向，至少要有需求会恢复的独立证据、足够的等待时间和可承担的判断错误损失。</p>
+<h2 id="book-05--3-如何分辨数据判断和愿望">3　如何分辨数据、判断和愿望</h2>
+<p>在进货前的一天，你只有三个可观察的同类摊位。甲摊售出 90 份，乙摊售出 70 份，丙摊只卖 50 份。这是三条假设的观察，不代表自己的销量在三种情形下各占三分之一。甲可能有熟客，乙可能提前售罄，丙可能被大雨打断。<strong>观察到的销量同时受库存与需求限制。</strong> 若甲只带了 90 份，最后一人走时已无货，真实需求可能更高。</p>
+<p>先按 50、70、90 各算一次，得到的是不同条件下的后果。只有在取得足够可比的历史记录、知道它们如何被抽取后，才有理由讨论概率分布。若进价仍谈不下来，可以改动最小批量、安排事先订单、协商退货；每次只改变一项，再问谁承担相应损失。</p>
+<p><strong>D 级观察作业｜两个时段各 45 分钟，交通费自定。</strong> 记录实际交付、售罄时点、天气、排队、参与人数，注明观察不到的线上单。收获是一张可比性检查表。若样本都在节假日，只能用于节假日的初步判断。</p>
+<p><strong>条件推导练习｜10 分钟，0 元。</strong> 若进价降到 5 元、预计卖 70 件、启动现金仍为 500 元呢？账面扣掉目标工钱多 30 元，启动需 600 元，仍有 100 元缺口。若隔壁根本没有那份时薪 25 元的工作，200 元就应称为个人目标，不能说自己实际损失了这份工资。</p></article><article id="book-06"><div class="part">基础课程　 /　07　·　22</div><h1 id="book-06--第六章-谁会付钱谁又能留下钱">第六章　谁会付钱，谁又能留下钱？</h1>
+<p>有人说，一条视频值 900 元。我们把这句话送回它原来的地方。</p>
+<p><a href="https://www.wuhuyouth.gov.cn/zlzx/cgggl/8984337.html" rel="noopener noreferrer" target="_blank">2026 年芜湖团市委摄影摄像服务采购成交公告</a>里，短视频拍摄含制作，按半天单机位、4K 规格，成交单价 900 元一条。公告还列出固定机位录制每次 500 元，摄影每次 900 元。服务期限为 12 个月。</p>
+<p>三个数字都可以查证，却拼不出一份月薪。首先，一个按条算，一个按次算。其次，半天说的是机位投入，剪辑、沟通和出行要另查。最后，采购单位与服务商约定单价，摄影师个人能分到哪部分，还隔着另一层约定。</p>
+<h2 id="book-06--1-一次交易三份答案">1　一次交易，三份答案</h2>
+<p>请试着分别问用服务的人、验收的人和出钱的人一句话。</p>
+<ul>
+<li>使用者最怕哪一步出错？活动过了就不能重拍。</li>
+<li>验收者以什么判断交付合格？清晰度、时长、格式、字幕和修改次数。</li>
+<li>付款者何时、凭什么手续支付？交付日、验收日、开票日和到账日可能各不相同。</li>
+</ul>
+<p>上面回答是教学示例，不能冒充这次采购的真实执行细节。客户说“很需要”，只回答了第一个问题的一部分。</p>
+<p><a href="https://pims.math.ca/files/Akerlof1970.pdf" rel="noopener noreferrer" target="_blank">阿克洛夫 1970 年的旧车市场模型</a>提供了一个解释。买方难以分辨质量时，可能只愿意按混合质量出价。好卖家若不接受，市场中剩下的质量会变化。进入一个陌生市场，首先暴露出来的可能是买方无法判断你的质量。样品、验收清单、可核实的过往履约记录分别解决不同的信息缺口。具体哪一种有用，需要试验。</p>
+<h2 id="book-06--2-给一个人分成-10他能拿多少">2　给一个人分成 10%，他能拿多少？</h2>
+<p>下面用一份虚构的 10,000 元订单，假设退款 1,000 元、直接费用 5,000 元、应由本单分摊的其他费用 2,000 元。费用之间不重叠，忽略税费，分成在最后计算。</p>
+<table>
+<thead>
+<tr>
+<th>约定基数</th>
+<th style="text-align: right;">基数</th>
+<th style="text-align: right;">按 10% 计算</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>原始订单额</td>
+<td style="text-align: right;">10,000</td>
+<td style="text-align: right;">1,000</td>
+</tr>
+<tr>
+<td>扣退款后的实收</td>
+<td style="text-align: right;">9,000</td>
+<td style="text-align: right;">900</td>
+</tr>
+<tr>
+<td>再扣直接费用的余额</td>
+<td style="text-align: right;">4,000</td>
+<td style="text-align: right;">400</td>
+</tr>
+<tr>
+<td>再扣其他费用的可分配余额</td>
+<td style="text-align: right;">2,000</td>
+<td style="text-align: right;">200</td>
+</tr>
+</tbody>
+</table>
+<p>同样写着“10%”，最大结果是最小结果的五倍。再加一个问题：如果退款发生在分成发放以后，谁负责补回？不写清楚，第一张分账单会决定两个人如何理解之前的口头承诺。</p>
+<p>这里可以回看原典读本第一篇的晋商案例。平遥裕庆协记当铺的记录里，魏国良的人力股从 1908 年的 0.5 俸变成 1923 年的 1 俸。分母也从 8.2 变成 10.1 俸。按份参与的比例从 6.10% 升到 9.90%。在两期可分利润相同的假设下，所得相对增加约 62.4%。如果后期可分利润降至早期的 60%，那么所得反而略降。核查路径见<a href="https://dept.hdc.edu.cn/u/cms/xb/201904/04170013v2k9.pdf#page=52" rel="noopener noreferrer" target="_blank">郭兆斌整理的清单册表 1</a>。后面两种利润情形都是反事实演算。</p>
+<h2 id="book-06--3-一个粉丝都没有怎样确定有人会买">3　一个粉丝都没有，怎样确定有人会买？</h2>
+<p>先从一笔过去的付款切入。某店每次换菜单都请人拍照，只有节日前更新。这就给出了买方、时间和具体结果。若老板已经有一位从不迟到、价格合适的合作人，需求存在也不等于你能拿到订单。下一步是问有没有未解决的小问题，例如临时加菜时图片尺寸不一致。</p>
+<p>把要验证的判断依次写出：店铺会遇到问题，店铺会为此花钱，店铺愿意试新服务，试单后可及时结款，自己拿到的净收入足够。<strong>每前进一步，需要新的证据。</strong></p>
+<p><strong>D 级作业｜约 60 分钟，线上 0 元。</strong> 找一则真实成交公告和一条同类商家的公开报价，抄下单位、规格、期限、验收人及费用负担。列出三项无法直接对比的地方。若只能找到报价，就把作业结论写成“有卖家开这个价”。不要推成“有人买过”。</p>
+<p><strong>条件推导练习｜5 分钟，0 元。</strong> 若甲给实收的 5%，乙给可分配余额的 20%，上表谁给得多？甲给 450 元，乙给 400 元。乙要打平，余额应为 2,250 元。若口径可被一个人单方改变，还要追问另一方能否核对账目。</p></article><article id="book-07"><div class="part">基础课程　 /　08　·　22</div><h1 id="book-07--第七章-能复制一万份的东西为什么仍会亏钱">第七章　能复制一万份的东西，为什么仍会亏钱？</h1>
+<p>一个会做表格的人，原来每次替一家店排班，后来把公式收进模板，任何店都可以下载。复制第二份几乎不费时间。但每个店长都希望他顺手改改员工姓名、休息日、跨夜班和节假日算法。到第四十个顾客，他又开始熬夜。</p>
+<p>这个虚构的故事留下一个可以计算的问题。<strong>一笔新订单里，有多少工作真的不用再做？</strong></p>
+<h2 id="book-07--1-把杠杆还原为四项成本">1　把“杠杆”还原为四项成本</h2>
+<p><a href="https://nav.al/product-media" rel="noopener noreferrer" target="_blank">纳瓦尔在《Product and Media are New Leverage》中的讨论</a>关注产品和媒体怎样让一份劳动触达更多人。这是实践者的分析。要估算经营结果，至少还得分清以下四项。</p>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>排班模板</th>
+<th>每多一个用户会怎样</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>首次制作</td>
+<td>设计公式、测试</td>
+<td>同版本可复用，后续大改要重估</td>
+</tr>
+<tr>
+<td>复制交付</td>
+<td>发送、存储、支付渠道</td>
+<td>单次可能很低，未必为零</td>
+</tr>
+<tr>
+<td>获客</td>
+<td>演示、咨询、投放</td>
+<td>靠前一批熟人测出的成本常常不能外推</td>
+</tr>
+<tr>
+<td>服务和维护</td>
+<td>培训、纠错、适配</td>
+<td>若每人需一小时，服务工时随人数增加</td>
+</tr>
+</tbody>
+</table>
+<p>设开发总投入 K＝6,000 元，每位付费用户在相同观察期净付 a＝99 元，交付与支持 19 元，获客 90 元。单个用户贡献 99−19−90＝−10 元。固定成本已经花掉也改变不了这个结果。若获客降到 30 元，每人贡献 50 元，120 人才收回 K。假设价格、退款和成本稳定且需求足够，未计后续大改、税费和资金时间价值。</p>
+<p><strong>判断的次序。</strong> 先查多来一个人还有没有正贡献，再问能来多少人，最后查自己能不能服务完。按月订阅的产品尤其要统一观察期。一个完整年度的投放费，不能与想象中永不流失的用户终身收入相比。</p>
+<h2 id="book-07--2-打开一家真实公司的利润表">2　打开一家真实公司的利润表</h2>
+<p><a href="https://www.sec.gov/Archives/edgar/data/796343/000079634326000045/adbe2025annualreporta.pdf#page=50" rel="noopener noreferrer" target="_blank">Adobe 2025 财年年报，合并利润表</a>覆盖截至 2025 年 11 月 28 日的财年。下表金额为<strong>百万美元</strong>，比例由本书以公司总收入为分母计算。包含订阅、产品、服务等业务。</p>
+<table>
+<thead>
+<tr>
+<th>科目</th>
+<th style="text-align: right;">原报表金额</th>
+<th style="text-align: right;">换算为每 100 美元收入</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>总收入</td>
+<td style="text-align: right;">23,769</td>
+<td style="text-align: right;">100.00</td>
+</tr>
+<tr>
+<td>收入成本</td>
+<td style="text-align: right;">2,551</td>
+<td style="text-align: right;">10.73</td>
+</tr>
+<tr>
+<td>毛利</td>
+<td style="text-align: right;">21,218</td>
+<td style="text-align: right;">89.27</td>
+</tr>
+<tr>
+<td>营业费用合计</td>
+<td style="text-align: right;">12,512</td>
+<td style="text-align: right;">52.64</td>
+</tr>
+<tr>
+<td>其中，研发</td>
+<td style="text-align: right;">4,294</td>
+<td style="text-align: right;">18.07</td>
+</tr>
+<tr>
+<td>其中，销售和营销</td>
+<td style="text-align: right;">6,488</td>
+<td style="text-align: right;">27.30</td>
+</tr>
+<tr>
+<td>营业利润</td>
+<td style="text-align: right;">8,706</td>
+<td style="text-align: right;">36.63</td>
+</tr>
+<tr>
+<td>净利润</td>
+<td style="text-align: right;">7,130</td>
+<td style="text-align: right;">30.00</td>
+</tr>
+</tbody>
+</table>
+<p>毛利减营业费用才得到营业利润。研发与销售营销已在费用合计内，不能再扣一次。净利润还包含营业以外项目和所得税。每 100 美元只有约 10.73 美元列入收入成本，不能据此说另外 89.27 美元都进了股东口袋。</p>
+<p>对照第一节还会发现，<strong>财报毛利和单客贡献采用了不同的费用分类</strong>。单客贡献要算新增获客成本，财报里销售营销通常单列。本表无法提供一个新增顾客的真实获取成本，也没测出复制代码对利润的独立影响。只选一家成功上市公司，会遗漏没有走到上市的企业。</p>
+<h2 id="book-07--3-收入变多原来的店是否更忙">3　收入变多，原来的店是否更忙？</h2>
+<p>另一种常见错觉来自分母的变化。<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0324/2026032400913_c.pdf#page=9" rel="noopener noreferrer" target="_blank">海底捞国际控股 2025 年度业绩公告第 9 页</a>列出自营餐厅的同店表现。纳入比较的 1,135 家店在比较期开始前已营业，且 2024、2025 两年各营业至少 300 天。</p>
+<table>
+<thead>
+<tr>
+<th>同一组门店</th>
+<th style="text-align: right;">2024 年</th>
+<th style="text-align: right;">2025 年</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>同店销售额，人民币千元</td>
+<td style="text-align: right;">35,269,083</td>
+<td style="text-align: right;">32,894,706</td>
+</tr>
+<tr>
+<td>同店平均日销售额，人民币千元</td>
+<td style="text-align: right;">85.2</td>
+<td style="text-align: right;">79.5</td>
+</tr>
+<tr>
+<td>同店平均翻台率，次／天</td>
+<td style="text-align: right;">4.1</td>
+<td style="text-align: right;">3.9</td>
+</tr>
+</tbody>
+</table>
+<p>以 2024 年为分母，同店销售额下降约 6.73%。平均日销售额用总收入除同店营业总天数，不能理所当然地除以 365。翻台率也在下降，仍缺桌数、客单、每桌人数等因素，无法据此断言下降完全由翻台造成。开业不久或营业天数不足的店被排除，更无法据此估计新店成活率。</p>
+<p>这与软件有何关系？把“同店”替换成“同一批客户”。如果前十家店的维护工时一直在增长，你只盯着新增下载量，很晚才会看见自己又回到按小时工作。</p>
+<h2 id="book-07--4-当模板卖不动时">4　当模板卖不动时</h2>
+<p>老师可以把问题拆给三个小组。第一组保留模板，限制支持范围。第二组把一次定制另行收费。第三组不再卖模板，直接向固定客户提供代排班服务。三组都交付一次相同结果，比较总工时、返工次数、可用性和买方愿付价格。</p>
+<p><strong>D 级练习｜利用已有工具，约 2 小时，0 元。</strong> 把自己最近一次交付拆成只能做一次、能复制、每位客户必须重做三栏，逐项写分钟数。收获是一张服务容量表。若没有买家，只能证明制作流程，不要填入虚构销量。</p>
+<p><strong>条件推导题｜10 分钟，0 元。</strong> 120 人可以摊回开发费。假如每人还需一小时额外支持，原来 19 元没有包含这项劳动，自己每月只有 30 小时，目标时薪 25 元，其他不变。此时每人只剩 25 元，需 240 人，单按支持能力至少 8 个月。需求来得更慢，回本还会再晚。</p></article><article id="book-08"><div class="part">基础课程　 /　09　·　22</div><h1 id="book-08--第八章-第一桶金以后怎样知道自己能停多久">第八章　第一桶金以后，怎样知道自己能停多久？</h1>
+<p>一位小店老板说，店里一年给他留下 12 万，家里必要开支只要 9 万。他准备停工一年，看看孩子，陪陪父母。</p>
+<p>请先把他的名字从排班表里擦掉。原来谁清晨去市场？谁负责修设备、招新人、处理投诉？如果这些工作雇人需要 6 万，设备每年还要预留 1 万才能维持原有能力，当年可持续留给家庭的金额就只剩 5 万。本例假设没有重复计费，其他必要开支已扣，经营状况与营运资金需求不变。这是一次假设演算。</p>
+<h2 id="book-08--1-从素封到家庭覆盖率">1　从“素封”到家庭覆盖率</h2>
+<p><a href="https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%E4%B8%89%E5%AE%B6%E8%A8%BB/%E5%8D%B7129" rel="noopener noreferrer" target="_blank">《史记·货殖列传》三家注</a>在谈到“素封”时，涉及不靠爵禄而财力可比封君的民间富有者。它没有定义今天家庭的财务自由，也没有要求富人停止工作。</p>
+<p>本书借此提出一个现代指标。先确定考察期，再把经营中本人必须承担的劳动替换掉，扣除维持收入所必需的支出、税费和其他不可避免费用，检查是否有现金能按时分到家庭手里。</p>
+<blockquote>
+<p><strong>必要支出覆盖率＝同一时期不依赖本人新增劳动且可持续取得的净现金流÷家庭必要支出。</strong></p>
+</blockquote>
+<p>上例用 12 万除以 9 万得到 1.33，调整后是 5 万除以 9 万，约 0.56。只要这些前提成立，停工一年仍差 4 万。覆盖率达到 1 只回答所选期间的一个问题。收入年末才来、账单每月到期，仍可能出现第二章的短缺。</p>
+<p><a href="https://www.berkshirehathaway.com/letters/1986.html" rel="noopener noreferrer" target="_blank">巴菲特 1986 年致股东信附录</a>提出估算企业所有者收益时，要考虑维持竞争地位和业务量所需的资本性投入，并指出该项难以精确估计。本书另加老板替代劳动、家庭支付节奏，属于教学改写。若账面已经扣过真实维修费，不得把同一笔再扣一次。</p>
+<h2 id="book-08--2-同一笔钱一共能撑多久">2　同一笔钱，一共能撑多久？</h2>
+<p>仍用这家人作例子。假设完全停工，手里可自由安排 60,000 元，必要支出平均每月 7,500 元，无其他新增收入或债务。若 5 万元匀速按月到账，月缺口约 3,333 元；若收入完全中断，月缺口 7,500 元。</p>
+<table>
+<thead>
+<tr>
+<th>情景</th>
+<th>可持续使用同一组假设的前提</th>
+<th style="text-align: right;">余额可覆盖约多久</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>收入按月均匀到账</td>
+<td>收入和支出都能按原水平延续</td>
+<td style="text-align: right;">18 个月</td>
+</tr>
+<tr>
+<td>收入完全中断</td>
+<td>无赊欠及其他来源</td>
+<td style="text-align: right;">8 个月</td>
+</tr>
+<tr>
+<td>收入每年最后一天才付，月初先付开销</td>
+<td>中途不可提前收取</td>
+<td style="text-align: right;">第 9 个月月初就缺钱</td>
+</tr>
+</tbody>
+</table>
+<p>第一行不能被当作预测，它还要求假设在第二年也继续成立。第三行最值得画出来：年度缺口只有 4 万，手里却有 6 万，照样可能过不了 9 月。</p>
+<h2 id="book-08--3-把安全边际变成可商量的数">3　把“安全边际”变成可商量的数</h2>
+<p><a href="https://www.berkshirehathaway.com/letters/1990.html" rel="noopener noreferrer" target="_blank">巴菲特 1990 年致股东信</a>明确讨论格雷厄姆《聪明的投资者》末章的安全边际原则。这是通过巴菲特的转引定位格雷厄姆，未把转引当作原著校勘。<a href="https://www.berkshirehathaway.com/letters/1992.html" rel="noopener noreferrer" target="_blank">1992 年的信</a>进一步说明价值估计和买入价格之间为何要留空间。借到日常经营上，可以问：估计错多少，这笔生意还行？</p>
+<p>第五章中若原本预计卖 80 件，达到工钱目标需要 78 件，只能容忍少卖 2 件。回收价从 2 元降至 0 时，需要卖 82 件，原先的预计销量已不足。这叫对条件做敏感性分析。它没有告诉我们任何证券值多少钱，也没有给出万能的折扣率。</p>
+<p><strong>一道反向题。</strong> 若商家声称“我只赚你 5%”，问清相对于成本还是售价。成本 100 元，卖价 105 元，成本加价率 5%，按售价算的毛利率约 4.76%。两个分母都合法地用于计算，表达时必须说明分母。</p>
+<h2 id="book-08--4-一次输不起的决定">4　一次输不起的决定</h2>
+<p>一个月能试四次、每次亏损封顶 50 元，和第一次就把全部房租押下去，即使平均结果相同，失败后的选择也不同。更要问提出方案的人失利时会承担什么。<a href="https://arxiv.org/abs/1308.0958" rel="noopener noreferrer" target="_blank">塔勒布与桑迪斯的论文</a>讨论在信息不透明、极端后果可能很大时，决策者与风险承担者分离的问题。共同承担损失仍不足以保证一个项目正确。</p>
+<p><strong>D 级练习｜30 分钟，0 元。</strong> 在纸上分别删掉最大客户、最稳定的一笔收入，再把一笔必要支出提前一个月，每次只改一个条件。结果是三张缺口表。若有一笔钱既算应急又算试验本金，先消除重复。承诺收益而要求先转账解锁、反复加款的任务，按<a href="https://tg.china-embassy.gov.cn/chn/lsfw/null/202507/P020250717645467572074.pdf#page=41" rel="noopener noreferrer" target="_blank">反诈材料第 17 项</a>识别刷单骗局，停止转账。本章不提供交易推荐。</p>
+<h2 id="book-08--5-为什么一本赚钱书要以停下来收尾">5　为什么一本赚钱书要以“停下来”收尾</h2>
+<p>最早那个失去店铺的人，重开的机会可能来自邻里信任，也可能来自储蓄、手艺或恰好扩张的市场。书读到这里，仍不能替他断言十年后一定会成功。我们能做的，是逐项说明哪些条件还在、哪些可以用小代价验证、哪些一旦失去就很难恢复。</p>
+<p>把开卷时写下的那件不愿放弃的事拿出来。如果一份计划计算了每一分钱，却假定你有无限健康、无限耐心和随时待命的家人，它仍是一份算错的计划。</p></article><article id="book-09"><div class="part">基础课程　 /　10　·　22</div><h1 id="book-09--第九章-同一套原理怎样进入不同行业">第九章　同一套原理，怎样进入不同行业？</h1>
+<p>工地负责人说“已经干完一半了”，餐馆老板说“今天翻了四次台”，网店店主说“今天发了一百单”。这三句话都很有用，却没有一个能直接回答月底还剩多少钱。</p>
+<p>这章是一堂综合测验。三个行业各取一个关键差别。完整的行业操作规范需要另外的行业证据和从业者核对。</p>
+<h2 id="book-09--1-零售看退货和库存">1　零售看退货和库存</h2>
+<p><strong>演算。</strong> 网店当天现购 100 件，进价 45 元，全数售出，单价 99 元。20 件全额退款并完整退回，结算后可再售。全数发货每件运杂费 8 元，退货每件另花 10 元。推广花 2,000 元，结算费用 320 元。</p>
+<ul>
+<li>退款后销售额为 80×99＝7,920 元。</li>
+<li>扣掉已售 80 件成本、发货费、退件处理、推广和结算费，余 1,000 元。</li>
+<li>银行账户为整批货支付了 4,500 元，加上其他费用，现金只增加 100 元。还有 900 元在货架上。</li>
+<li>若退回的货全部报废，原先的 900 元资产也消失，余款口径降至 100 元。还没扣本人劳动、固定费与税费。</li>
+</ul>
+<p><strong>实地取证要点。</strong> 对齐同一批订单的下单、签收、退款和最终结算日。用今天的发货数配上周的退款数，可能把两个批次混到一起。</p>
+<h2 id="book-09--2-餐饮看能交付的订单">2　餐饮看能交付的订单</h2>
+<p>假设一家小店每月开 26 天，每天 12 张桌，平均每单占一张桌。一单扣食材等变动支出后余 15 元。固定费用 12,000 元，店主目标工钱 6,000 元。假设没有外卖。</p>
+<p>每月需要 (12,000＋6,000)÷15＝1,200 单，平均每天约 46.15 单。若每天接相同整数单，目标是 47 单。按月均口径，每桌每天约需 3.85 单。若实际只有午、晚两个时段，各最多服务一轮客人，满座也只有 24 单。租金再便宜也要把产能代回去。</p>
+<p>第七章那家连锁企业的同店翻台率约为 3.9，数字和 3.85 看起来接近。能不能据此签租约？不能。连锁店的时段、品牌、桌数口径和后厨速度都未被复制。还要测现场的高峰拥堵、工作日空座和服务时长。</p>
+<p><strong>再改一个条件。</strong> 每天即使坐满两轮，月订单也只有 624。想仍然留下 18,000 元，每单贡献至少要到 28.85 元。若菜单真的提价，客流又可能变化。数学算出了必须达到的条件，市场还没有承诺接受。</p>
+<h2 id="book-09--3-建筑看计量验收和收款权">3　建筑看计量、验收和收款权</h2>
+<p><a href="https://static.cninfo.com.cn/finalpage/2026-04-18/1225123336.PDF#page=10" rel="noopener noreferrer" target="_blank">中国建筑股份有限公司 2025 年合并资产负债表，流动资产部分</a>把货币资金、应收账款、合同资产分行列示。截至 2025 年 12 月 31 日，三行依次为 411,670,207、415,558,761、588,967,936，单位都是<strong>人民币千元</strong>。这是集团报表上的期末存量，不能据此推断某个包工班组的拖款率或实际损失。</p>
+<p>为什么要专门记项目节点？查<a href="https://htsfwb.samr.gov.cn/View?id=082423f0-e9cb-41a2-b88c-bdc70b5619d8" rel="noopener noreferrer" target="_blank">住建部与原国家工商总局 2017 版施工合同示范文本</a>，分别读计量、进度款支付和质量保证金。示范文本供认识条款结构，具体权利义务要看适用规定和实际合同。以下数字全部虚构。</p>
+<p>某项目约定价 10 万元，开工前收 1 万元，第 30 天累计支出 6 万元，第 45 天验收到账 7 万元，余下 2 万元第 90 天到账。假设开工日至第 30 天支出递增，此后没有其他收付。总收支差 4 万，最大资金缺口 5 万。若第 45 天只确认工作量，到第 75 天才到账，缺口大小不变，持续时间多 30 天。若期间还有下一个项目的人员和材料支出，峰值就可能改变。</p>
+<p><strong>最小记录单元。</strong> 哪道工序、谁确认、确认多少、何时可以申请、何日到期、实际到账多少。六个字段留一项空白，就不能把“已完工金额”直接填进可用现金表。</p>
+<h2 id="book-09--4-跨行业的共同试卷">4　跨行业的共同试卷</h2>
+<table>
+<thead>
+<tr>
+<th>同一道问题</th>
+<th>零售</th>
+<th>餐饮</th>
+<th>建筑</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>交付单位</td>
+<td>最终留存的一件商品</td>
+<td>一桌或一份实际结算的餐食</td>
+<td>可计量并按约确认的工作量</td>
+</tr>
+<tr>
+<td>主要瓶颈举例</td>
+<td>库存、退款期</td>
+<td>时段、桌位、厨房</td>
+<td>垫款、验收、付款节点</td>
+</tr>
+<tr>
+<td>看起来最像收入的误导数字</td>
+<td>下单额</td>
+<td>排队人数</td>
+<td>签约额</td>
+</tr>
+<tr>
+<td>扩大之前再查什么</td>
+<td>追加投放后的净贡献</td>
+<td>最忙时还能否按时交付</td>
+<td>第二个项目是否与第一个一起缺钱</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结业练习｜D，约 45 分钟，0 元。</strong> 任取自己熟悉的一项工作，按表补第四列，给每格写出可查证的材料。再回答三个问题：没有这份工作我能做什么？这笔钱最晚什么时候才能动用？我最有可能漏掉哪一项劳动？合格答案可以写“未知”，同时注明下一份应当查找的证据。</p>
+<p><strong>评分示例。</strong> “建筑利润高”没有口径。“这个假设项目在第 30 天的累计缺口为 5 万元，尚未计第二项目支出”有时间、金额、范围和遗漏项，可以被别人复算。这就是后续各行业分册共同遵守的写法。</p></article><article id="library-01"><div class="part">原典读本　 /　11　·　22</div><h1 id="library-01--一俸到底值多少钱从中国与南亚的原典读到商号账本">一俸到底值多少钱？从中国与南亚的原典读到商号账本</h1>
+<p>平遥一家当铺，魏国良的人力股从半俸涨到一俸。若你是魏国良，会告诉家里人，往后能多挣一倍了吗？</p>
+<p>先把答案留在纸上。接下来读几种不同的证据。思想家提出一种解释，史家记下一段成败，商人写下彼此的承诺，账房最后才记录怎样分配。哪一步能证明收入真的增加了？</p>
+<h2 id="library-01--一-一个人为什么愿意付钱让别人干活">一　一个人为什么愿意付钱让别人干活</h2>
+<h3 id="library-01--01-孟子问种粮的人为什么不自己做锅">01　孟子问，种粮的人为什么不自己做锅</h3>
+<p><a href="https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E6%BB%95%E6%96%87%E5%85%AC%E4%B8%8A" rel="noopener noreferrer" target="_blank">《孟子·滕文公上》，许行章</a>记述孟子与陈相的问答。陈相转述许行的主张，孟子就追问许行戴什么帽子、用什么锅和农具。许行用粮食换来所需的器物。如果每个人都要等自己学会制陶和冶铁才能耕作，日子还过得下去吗？</p>
+<p>这段论辩随后转向治人与治于人的等级主张。读者可以单独检验其中有关分工的推理，无须接受整套政治判断。知道别人做得快，也还不能推出自己值得花钱外包。</p>
+<p><strong>拿今天的小店来检验。</strong> 一项工作自己做要四小时，外包后讲需求、验收、返工仍要两小时。花一百元实际买回两小时。假如这两小时能接到每小时净剩六十元的订单，其他条件相同，外包多留二十元。如果根本没别的订单，多出来的首先是时间。这段时间也可以用来休息，只是不能把休息填到现金收入栏。以上数字均为假设。</p>
+<h3 id="library-01--02-荀子的第二个问题谁负责哪一段">02　荀子的第二个问题，谁负责哪一段</h3>
+<p><a href="https://zh.wikisource.org/wiki/%E8%8D%80%E5%AD%90/%E5%AF%8C%E5%9C%8B%E7%AF%87" rel="noopener noreferrer" target="_blank">荀子《富国篇》，开篇至“足国之道”段</a>把个人难以兼通百技和多人合作容易起争执放在一起讨论。他所提出的秩序带有礼制背景。今天可以借用的追问是，分工节省的时间，有没有被协调和争执吃掉？</p>
+<p>在两人合拍一条短片的例子中，摄影师说交付了原片，剪辑师说素材缺声，客户说没收到成片。三个人对“完成”各有理解。若想检验分工是否有用，可以比较同一种任务单人做与两人做的<strong>全部人时、返工次数、最后验收日期</strong>。只记录摄影师用时会把别人的工作漏掉。</p>
+<h2 id="library-01--二-一件便宜货为什么会让人破产">二　一件便宜货为什么会让人破产</h2>
+<h3 id="library-01--03-同一篇史记三种不同的判断">03　同一篇《史记》，三种不同的判断</h3>
+<p><a href="https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7129" rel="noopener noreferrer" target="_blank">司马迁《史记》卷一二九《货殖列传》，计然、范蠡与白圭各段</a>常被人剪成低买高卖的一句口诀。把上下文连起来读，会发现至少有三个问题。</p>
+<table>
+<thead>
+<tr>
+<th>叙述中的人物</th>
+<th>这段文字看重什么</th>
+<th>今天还得补哪一笔证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>计然</td>
+<td>辨别余缺，注意易腐之货，保持财物流通。篇中“贵出如粪土，贱取如珠玉”放在他的发言里</td>
+<td>库存能保质多久？付出货款到收回现金要几天？</td>
+</tr>
+<tr>
+<td>范蠡，又称陶朱公</td>
+<td>叙事中看重陶地交通便利、各方货物汇集</td>
+<td>这一地点带来的新增订单，能不能覆盖租金和物流差额？</td>
+</tr>
+<tr>
+<td>白圭</td>
+<td>在丰收、出茧等不同时间，交换品种与方向随之改变</td>
+<td>下一次需求出现前，谁愿意接货？若今年与往年不同怎么办？</td>
+</tr>
+</tbody>
+</table>
+<p>同篇所述丰歉周期不宜直接拿来预测今天的价格。史家对范蠡经营经历的叙述，不能代替能逐年查账的收益记录。后世题名“陶朱公”的格言，还要另查成书与传承。</p>
+<h3 id="library-01--04-管子里谁在买谁在卖">04　《管子》里谁在买，谁在卖</h3>
+<p><a href="https://zh.wikisource.org/wiki/%E7%AE%A1%E5%AD%90/%E7%AC%AC73%E7%AF%87%E5%9C%8B%E8%93%84" rel="noopener noreferrer" target="_blank">传世《管子》第七十三篇《国蓄》，“岁适美”一段</a>从丰年谷贱、歉年缺粮讲起，讨论执政者怎样在物资有余和不足时分别收储与投放。此处按篇名引书，不把全篇当成管仲口述实录。</p>
+<p>一个有仓库和调度能力的政权，和一个租仓、月底要付工资的小店，面对同一条价格曲线，能采取的行动很不同。把小店的销售回款推迟一月，逐日重算可用余额。<strong>如果在价格回升前就得卖货付工资，即便猜对方向也未必能得到价差。</strong> 这条判断来自现金约束。原文没有给出小商户的最优仓位。</p>
+<h3 id="library-01--05-南亚的贸易主管先算过河费">05　南亚的贸易主管先算过河费</h3>
+<p><a href="https://www.wisdomlib.org/hinduism/book/kautilya-arthashastra/d/doc366062.html" rel="noopener noreferrer" target="_blank">古印度《政事论》第二卷第十六章，R. Shamasastry 英译本</a>传统归于考底利耶（Kauṭilya）。本章讨论贸易主管的职责。计算向外地运货是否有利时，书中列出关税、道路和渡口费用、商人与随行人员的生活开支等。这里取其核算方法，古代征费项目没有现代通用税率的含义。</p>
+<p><strong>三书对读。</strong> 《史记》追问时机和地点，《国蓄》追问由谁收储和调度，《政事论》把从一地到另一地的费用列出来。现把三种问题同时放进一笔批发生意。</p>
+<blockquote>
+<p>教学演算。某批货一百件，进价每件八元，外地有人按十二元收。运杂费共一百二十元，随车和食宿八十元，预计损耗十件，损坏品无残值。暂未计自己的劳动和其他费用。</p>
+</blockquote>
+<p>账面价差看似有四百元。到货只剩九十件能卖，实收一千零八十元，扣去八百元进货款和两百元途中支出，只余八十元。若货损十七件，八十三件只卖九百九十六元，就要亏四元。这里的保本条件是<strong>至少有八十四件按原价结算</strong>。只要对方还可压价、拒收或延期付款，另有风险。</p>
+<p>这一趟是否值得走，还取决于收购约定是否可靠、最多能承受几件损失、预付的一千元何时回家。出发前若只知道两地报价，很难判断赚不赚钱。把这道题移到零售、餐饮和建筑业，途中损耗可以分别换成退货、废料和返工，再重建各自的计算式。</p>
+<h2 id="library-01--三-几成分红一定要问清分母">三　几成分红，一定要问清分母</h2>
+<h3 id="library-01--06-徽商的合同里亏损也有份">06　徽商的合同里，亏损也有份</h3>
+<p>光绪十九年正月，程振之等五人为溪西码头的永聚泰记粮行订立合同。按<a href="https://yangtze.silkroadinfo.org.cn/2016/8/8/200912412445914.pdf#page=2" rel="noopener noreferrer" target="_blank">卞利《论明清时期徽商的法制观念》第 2 页录文</a>，五股每股出鹰洋二百元，合计一千元。合同规定盈余次年按股分，亏损也要按股补足。关于官利，文末另有待经营三年后再盘结的附批。读到正文的年度条款就停下来，容易漏掉这行。</p>
+<p><strong>能证明到哪一步？</strong> 这份录文支持商人曾经这样约定。它不能证明股东后来确实补款，或者粮行一定赚钱。用这份合同研究信用，下一步最有用的证据是相应的收款、盘账和争议记录。不能把清代商号的约定套作今天的法律责任。</p>
+<h3 id="library-01--07-晋商的账簿里股数翻倍比例却没翻倍">07　晋商的账簿里，股数翻倍，比例却没翻倍</h3>
+<p>开头的问题出自山西平遥侯冀村的裕庆协记当铺。<a href="https://dept.hdc.edu.cn/u/cms/xb/201904/04170013v2k9.pdf#page=52" rel="noopener noreferrer" target="_blank">郭兆斌《平遥侯冀村裕庆协记当铺清单册价值述论》，《邯郸学院学报》2018 年第 2 期，第二节表 1 及其后分红记录</a>，整理了商号留存的清单册。银钱股对应资本，人力股让部分掌柜和伙计按份参与分红。下表摘取其中一人的记录，最后一列由本书按表内总数计算。</p>
+<table>
+<thead>
+<tr>
+<th>合同年份</th>
+<th style="text-align: right;">魏国良人力股，俸</th>
+<th style="text-align: right;">全部钱股与人力股合计，俸</th>
+<th style="text-align: right;">按份计的比例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1908，光绪三十四年</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">8.2</td>
+<td style="text-align: right;">6.10%</td>
+</tr>
+<tr>
+<td>1911，宣统三年</td>
+<td style="text-align: right;">0.6</td>
+<td style="text-align: right;">8.7</td>
+<td style="text-align: right;">6.90%</td>
+</tr>
+<tr>
+<td>1914，民国三年</td>
+<td style="text-align: right;">0.8</td>
+<td style="text-align: right;">8.7</td>
+<td style="text-align: right;">9.20%</td>
+</tr>
+<tr>
+<td>1917，民国六年</td>
+<td style="text-align: right;">1.0</td>
+<td style="text-align: right;">9.4</td>
+<td style="text-align: right;">10.64%</td>
+</tr>
+<tr>
+<td>1920，民国九年</td>
+<td style="text-align: right;">1.0</td>
+<td style="text-align: right;">9.7</td>
+<td style="text-align: right;">10.31%</td>
+</tr>
+<tr>
+<td>1923，民国十二年</td>
+<td style="text-align: right;">1.0</td>
+<td style="text-align: right;">10.1</td>
+<td style="text-align: right;">9.90%</td>
+</tr>
+</tbody>
+</table>
+<p>从第一行到最后一行，个人份额数增长一倍，占比只提高约 3.80 个百分点。更值得注意的是最后三次，他始终拿一俸，占比却从 10.64% 逐次下降。其他人的份额也在变。</p>
+<p>还能更进一步。假定两期都按份均分，记两期可分利润为甲、乙。若要末期应分金额达到首期的两倍，必须满足：</p>
+<blockquote>
+<p>乙 × (1 ÷ 10.1) ≥ 2 × 甲 × (0.5 ÷ 8.2)</p>
+</blockquote>
+<p>当甲为正时，乙至少要达到甲的 <strong>1.232 倍左右</strong>。这只是算出条件，并未声称当铺的实际利润增长了这么多。论文还提到，账期内预支的款项会在分红时扣除。应分额、结账当日收到的钱和实际购买力，仍然要分开。</p>
+<p><strong>把两份史料放在一起。</strong> 徽商粮行合同把亏损如何补写进文字，晋商当铺账册留下了分配总份额如何变动的记录。两家机构、两套约定。不能据此认定当铺的人力股也要像粮行出资人那样补亏。拿到一份今天的分成邀约，至少有四个变量值得核查——按哪笔钱分、总份额能否增加、什么时候结算、谁负担亏损。</p>
+<h3 id="library-01--08-寻找一间店一辈子的材料">08　寻找一间店一辈子的材料</h3>
+<p><a href="https://www.nopss.gov.cn/n1/2022/0328/c219544-32385707.html" rel="noopener noreferrer" target="_blank">马勇虎《利用徽商文书资料 深化拓展徽商研究》</a>列出开业合同、货单、账簿、年终盘单、分配红单与歇业清算协议等文书，提及明代《万历程氏染店查算帐簿》。这是研究者给出的史料线索，本章未见染店账簿原件，不据此报告年利润。</p>
+<p>一家小店的营业额截图，大致相当于抽出旧账里几张销货单。若没有采购账、欠款、库存与最后清算，读者看不到资金最终去了哪里。几个世纪之后，判断一个赚钱故事可信到哪一步，仍然可以从寻找缺失的凭据做起。</p>
+<h2 id="library-01--四-赚到了钱谁有权先用">四　赚到了钱，谁有权先用</h2>
+<h3 id="library-01--09-一家人要留下几份备用">09　一家人要留下几份备用</h3>
+<p><a href="https://suttacentral.net/dn31/en/sujato?lang=en&amp;layout=linebyline&amp;reference=main" rel="noopener noreferrer" target="_blank">巴利《长部》第 31 经《善生经》，Bhikkhu Sujato 英译，26.19–26.22</a>谈到将财富分成四份，一份享用，两份投入工作，一份留待困难时使用。这条面向在家生活的教诲，提醒人们同时安排当下生活、未来生产与意外之需。它没有给出适用于所有现代家庭的工资分配实验。</p>
+<p>假设一个家庭月入五千元，必要支出三千八百元。若硬把生活费限制为四分之一，预算一开始就差两千五百五十元。此时更有意义的观察是，扣除必要开销后剩下的一千二百元里，有多少必须为下个季度的大额支出保留。</p>
+<h3 id="library-01--10-国家收入增加是谁的收益">10　国家收入增加是谁的收益</h3>
+<p><a href="https://zh.wikisource.org/wiki/%E9%B9%BD%E9%90%B5%E8%AB%96/%E5%8D%B701" rel="noopener noreferrer" target="_blank">桓宽《盐铁论》卷一《本议第一》</a>中，文学担忧与民争利，主张罢除盐铁等政策。大夫则强调边防支出，需要财源。两方评价同一套政策，所看重的损益项目不同。这里依据书中的论辩，不能据此认定任一方已测出社会总收益。</p>
+<p>回到一家店，若赶工使当期利润增加，但家人因此无偿加班，经营者的账和家庭成员的账就会给出不同答案。比较两种工作安排时，把每位参与者的额外时间和实际到手金额都列出。谁少拿了钱、谁多承担了风险，才看得清楚。</p>
+<h2 id="library-01--课后实验-换一个条件结论会翻转吗">课后实验　换一个条件，结论会翻转吗</h2>
+<p>以下为编者练习，时间是预计投入，收益是能检查的学习成果。原典证明有过这种思想或约定，实际增收效果须另行研究。</p>
+<table>
+<thead>
+<tr>
+<th>练习</th>
+<th>成本</th>
+<th>可验收的收益</th>
+<th>证据与限制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>把外包题的验收时间改为三小时</td>
+<td>5 分钟，0 元</td>
+<td>算出能多接的工作只值 60 元，扣外包费后少 40 元</td>
+<td>条件推导，前提是确有订单</td>
+</tr>
+<tr>
+<td>把异地收购价改到每件 11 元</td>
+<td>5 分钟，0 元</td>
+<td>算出须有 91 件能结算，坏掉十件即亏 10 元</td>
+<td>条件推导，仍未计算本人劳动</td>
+</tr>
+<tr>
+<td>把当铺案例的两期可分利润都假设为 1 万个货币单位</td>
+<td>10 分钟，0 元</td>
+<td>按未取整分数算得约 609.76 与 990.10，差约 380.34</td>
+<td>史料表格加假设利润，非历史实收</td>
+</tr>
+<tr>
+<td>请一位合伙人分别解释分成基数和亏损承担，再比较两人答案</td>
+<td>约 20 分钟，0 元</td>
+<td>找出一处理解差异，或确认表述一致</td>
+<td>探索性练习，不证明口头一致即可避免纠纷</td>
+</tr>
+</tbody>
+</table>
+<p><strong>留给下一位研究者。</strong> 想知道人力股是否让商号更赚钱，仍需比较有无制度变化、行业与经营环境相近的多家商号，并把经营失败、未留全账的商号列为可能缺失的样本。只读成功者留下的几册账，无法回答这个因果问题。</p></article><article id="library-02"><div class="part">原典读本　 /　12　·　22</div><h1 id="library-02--原典导读一趟货谁出了钱谁赚到钱">原典导读｜一趟货，谁出了钱，谁赚到钱？</h1>
+<p>一批货从乡下运进城，城里的卖价比乡下高两成。车上坐着司机、替人卖货的经手人，还有花自己的钱买下这批货的商贩。三个人走同一条路，看到同一张价目表。到了晚上，谁可以说自己赚了两成？</p>
+<p>读下面十一份材料，可以沿着三个问题往下查。第一，差价从哪里来？第二，扣掉什么才能算自己的钱？第三，交易有争议时，靠什么说清？</p>
+<p>本篇的原典包括传世著作与实物档案。古代文本依所链英译本或馆藏释读转述，另有标明的现代演算。法学争论、宗教规范、交易草案与结算记录能证明的事情各不相同。以下“试一试”均为编者设计的低成本练习，未测量增收效果。</p>
+<h2 id="library-02--一-为什么同一件货在两处能卖出不同的价">一　为什么同一件货，在两处能卖出不同的价？</h2>
+<h3 id="library-02--01-色诺芬经济论第二十章一个人究竟在买什么">01　色诺芬《经济论》第二十章｜一个人究竟在买什么？</h3>
+<p><strong>出处</strong>　<a href="https://www.gutenberg.org/files/1173/1173-h/1173-h.htm" rel="noopener noreferrer" target="_blank">《经济论》英译本，第二十章末，伊斯科马科斯讲述父亲买地的段落</a>。可在文内搜 <code>corn-hunger</code>。</p>
+<p>伊斯科马科斯说，父亲爱买疏于经营的土地，整治好了，有好价便卖掉，再买另一块。苏格拉底顺着这个说法开玩笑，粮商也“爱”粮食，远航买来后，还要打听哪里的人最看重这批粮食，运去卖掉。</p>
+<p>两个动作值得分开。整治土地改变了标的本身，运粮改变了货物可供谁使用。对话提供了两种解释，缺少连续买卖记录，也没有算齐劳动和运输成本。古代庄园主拥有的土地、劳力与权力，普通读者未必拥有。</p>
+<p><strong>试一试</strong>　同一把旧椅子，给出原样自提、修好自提、原样送到家三种报价。分别记买家实际接受的加价、维修工时、运费和空跑。若只有询价，三种方案的收益都仍然未知。</p>
+<h3 id="library-02--02-亚里士多德政治学第一卷第十一章能预测还是能控制供给">02　亚里士多德《政治学》第一卷第十一章｜能预测，还是能控制供给？</h3>
+<p><strong>出处</strong>　<a href="https://classics.mit.edu/Aristotle/politics.1.one.html" rel="noopener noreferrer" target="_blank">《政治学》第一卷，Part XI，泰勒斯与榨油机</a>。</p>
+<p>书中把这段叙述称为轶事。泰勒斯预料橄榄会丰收，冬季以少量押款预订米利都与希俄斯的榨油机。到了收获期，各家同时要用机器，他有了开价的能力。亚里士多德随后讨论了独占的作用。</p>
+<p>丰收预测、预订成本低、缺少竞争者、设备需求集中，四件事恰好碰到一起。只讲第一件事，读者会把全部收益都归给预测能力。原文没有逐笔账目，也没有交代预测失败时押款能否退回。</p>
+<p><strong>试一试</strong>　比较一台普通设备在旺季和淡季的公开租价，另记替代设备、取消费用与闲置时间。若顾客随时能改用另一台，囤着设备等涨价的理由便弱了。纸面测算即可。</p>
+<h3 id="library-02--03-伊本赫勒敦历史绪论第五章第九节把货放到下个月还是运到另一座城">03　伊本·赫勒敦《历史绪论》第五章第九节｜把货放到下个月，还是运到另一座城？</h3>
+<p><strong>出处</strong>　<a href="https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter5/Ch_5_09.htm" rel="noopener noreferrer" target="_blank">北非学者伊本·赫勒敦，《历史绪论》英译本，第五章第九节“商业的含义、方法与种类”</a>。</p>
+<p>这一节把等候市价变化、把货运往需求较大的地方并列。前者利用时间差，后者利用地点差。读到作者转述老商人低买高卖的概括时，先做一个减法。把货留到下月，会增加仓储、坏损和资金占用。把货运到外地，会增加包装、运输、退货与沟通。原文没有给出现代生意的获利概率。</p>
+<p><strong>试一试</strong>　拿已拥有的一件闲置物品，同时询问本地收购价与异地扣费后回收价。若异地仅能查到挂牌价，把它标作要价，留空实际回款一栏。</p>
+<h3 id="library-02--04-理查德坎蒂隆商业性质概论第一部第十三章进价确定卖价还没有着落">04　理查德·坎蒂隆《商业性质概论》第一部第十三章｜进价确定，卖价还没有着落</h3>
+<p><strong>出处</strong>　<a href="https://www.econlib.org/library/NPDBooks/Cantillon/cntNT.html?chapter_num=15" rel="noopener noreferrer" target="_blank">《商业性质概论》英译本，第一部第十三章，农户、运输商与零售商</a>。</p>
+<p>有人按当天的确定价格向农户买货，运进城后能卖多少仍未可知。零售商也可以坚持自己的开价，可顾客能走去邻店，店里的费用仍在发生。这给等待好价补上了时间成本。坎蒂隆描写的是一类经营关系。若买家已承诺固定收购价，就要另外查履约、验收与拒收风险。</p>
+<p><strong>试一试</strong>　把一笔采购的金额、付款日写在左边，把客户已确认的最低数量、价格、验收条件和收款日写在右边。任何一侧的口头预期都单独列出，看看哪些风险还留在自己手里。</p>
+<h3 id="library-02--对读实验-什么时候不值得再等一天">对读实验　什么时候不值得再等一天？</h3>
+<p>色诺芬写到粮商打听去处，伊本·赫勒敦把地点和时间分开，坎蒂隆追问等候时谁在付钱。三处文字可以合成一道可计算的选择题。下面的数值只作教学演算，三位作者都没有给出这组数字。</p>
+<p>假设手上已有 100 件货，今天本地整批收购的净报价是 800 元。另有两种选择。</p>
+<table>
+<thead>
+<tr>
+<th>选择</th>
+<th>假设</th>
+<th style="text-align: right;">可与今天 800 元比较的金额</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>今天运往外地</td>
+<td>对方确认收货后付 980 元，运输、包装和验收支出合计 150 元，全部验收</td>
+<td style="text-align: right;">830 元</td>
+</tr>
+<tr>
+<td>再等七天</td>
+<td>七天后整批可能卖 1,000 元，也可能只卖 650 元，保管费合计 35 元</td>
+<td style="text-align: right;">高价时 965 元，低价时 615 元</td>
+</tr>
+</tbody>
+</table>
+<p>若不计利息，暂且只比较平均金额，等候方案的期望净回款是 615＋350p，其中 p 是卖到高价的概率。超过本地报价，需要 p 大于 52.86% 左右。超过外地的 830 元，需要 p 大于 61.43% 左右。两个百分数都是决策门槛，题目没有提供估计真实概率所需的数据。</p>
+<p>还有三笔账要分开看。</p>
+<ol>
+<li>今天决定怎样处理现货，三种方案都已发生的同一笔进货款可以在比较中抵消。复盘整趟生意时，进货款必须扣回。</li>
+<li>若异地顾客可能拒收，830 元也变成有条件的结果。只有挂牌价、没有买方承诺时，先把这一格改成未知。</li>
+<li>若第三天必须用这笔钱付房租，手里也没有其他钱，等候方案的第七天均值再高，也解决不了第三天的缺口。</li>
+</ol>
+<p>把第一行的运杂费从 150 元改成 185 元，异地就只能收回 795 元。门槛恰在 180 元。对这个人来说，核实一次运费，可能比再读十条行情预测更能改变决定。</p>
+<h2 id="library-02--二-拿在手上的货究竟属于谁">二　拿在手上的货，究竟属于谁？</h2>
+<h3 id="library-02--05-开罗藏经库合伙草案两个人说好一起做亏损究竟怎样分">05　开罗藏经库合伙草案｜两个人说好一起做，亏损究竟怎样分？</h3>
+<p><strong>出处</strong>　<a href="https://geniza.princeton.edu/en/documents/9141/" rel="noopener noreferrer" target="_blank">普林斯顿大学开罗藏经库项目，Moss. VII,17，档案号 9141，正面第 1–22 行及右边注</a>。犹太阿拉伯语，馆方据笔迹等线索编年为公元 1133–1136 年，归于 Ḥalfon b. Netanel ha-Levi 手书。文本没有签名和日期。</p>
+<p>草稿涉及 Sibāʿ 交出的 200 第纳尔，以及一名经营者拟前往亚历山大里亚做的买卖。正面英译第 9–11 行谈到停工、货损与半数份额，第 12–16 行谈到出行、委托他人带货时各自承担相应风险并通知对方。</p>
+<p>这里有个值得保留的疑点。馆方摘要中既出现共同分担某些损失的表述，也出现由出资人承担全部损失风险的概括。两者是否指不同情形，仍需结合原语和相关文书再考。按这份草稿，不能断言全部风险统一对半分，也不能确认款项最终照约交付。</p>
+<p><strong>试一试</strong>　两位拟合作的人各自填写一张纸，分别写出中途停工、货损、客户欠款、换人交付时由谁出钱、谁通知、用什么记录。若答案不同，先列分歧。该练习只用于核对预期。</p>
+<h3 id="library-02--06-1248-年蒙彼利埃代销文书卖掉一批货有多少可以留给自己">06　1248 年蒙彼利埃代销文书｜卖掉一批货，有多少可以留给自己？</h3>
+<p><strong>出处</strong>　<a href="https://sourcebooks.web.fordham.edu/source/1248sale-ack.asp" rel="noopener noreferrer" target="_blank">1248 年 6 月 10 日，Bartholomew 向 Rolland Vendemmia 出具的代销确认书，福特汉姆大学史料集英译</a>。</p>
+<p>经手人确认收到价值 23 镑 10 索尔多的货物，采用热那亚货币计价，拟运往蒙彼利埃销售。文书约定交回本金与利润，保留为运送和销售而发生的开支。它提供的是约定，未提供这批货最后的销售结果。仅凭这段文字也算不出经手人的完整劳动报酬。</p>
+<p><strong>试一试</strong>　模拟替人卖一件二手物品，买家付 500 元，须交给货主 430 元，另付运费 30 元和平台费 10 元。完成结算后经手人尚余 30 元，自己的工时还没扣。若把收到的 500 元全叫收入，会错判这门生意。</p>
+<h3 id="library-02--07-1248-年买船份额的确认书拥有六分之一条船能拿走六分之一的运费吗">07　1248 年买船份额的确认书｜拥有六分之一条船，能拿走六分之一的运费吗？</h3>
+<p><strong>出处</strong>　<a href="https://sourcebooks.web.fordham.edu/source/1248pship3.asp" rel="noopener noreferrer" target="_blank">1248 年 7 月 17 日，James Lavagne 向 William Cadenet 出具的购船份额确认书，福特汉姆大学史料集英译</a>。</p>
+<p>代理人记录了两笔不同船只的权益，一笔为圣伦纳德号的六分之一，另一笔为圣阿格尼丝号的三十三分之一，还提到自己扣取的利润份额。船的权益、代理报酬与船上货物的归属是三个问题。材料没有给出航次结算，无法据此推出投资回报率。</p>
+<p><strong>试一试</strong>　给一个合伙小店分别画出设备归属、日常劳动报酬、剩余利润分配三栏。再加一栏，假设明天歇业，设备卖掉的钱如何分。四栏的比例可能各不相同。</p>
+<h2 id="library-02--三-哪些数可以信哪些承诺日后能查">三　哪些数可以信，哪些承诺日后能查？</h2>
+<h3 id="library-02--08-密西拿与巴比伦塔木德同一笔差额为什么既是五分之一又是六分之一">08　《密西拿》与《巴比伦塔木德》｜同一笔差额为什么既是五分之一，又是六分之一？</h3>
+<p><strong>出处</strong>　<a href="https://www.sefaria.org/Mishnah_Bava_Metzia.4.3" rel="noopener noreferrer" target="_blank">《密西拿》Bava Metzia 4:3</a> 与<a href="https://www.sefaria.org/Bava_Metzia.49b?lang=bi&amp;with=all" rel="noopener noreferrer" target="_blank">《巴比伦塔木德》同篇 49b，拉夫与舍穆埃尔的讨论</a>。这是不同层次的拉比法学文本，这里合读为一题。</p>
+<p>《密西拿》谈及交易价格偏离价值达到一定程度时的救济，也谈到留给买方找懂行情的人查价的时间。后续讨论有一个很好的算术例子。东西值 5，成交价为 6，差额 1 相对价值是五分之一，相对付款额是六分之一。选择何种分母会影响规则如何适用。</p>
+<p>这两份文本不支持“某个民族统一赚六分之一”的说法。物品价值也不等于卖家的进货成本。下题只是借用分母之辨。</p>
+<p><strong>试一试</strong>　若进货花 80 元，卖了 100 元，暂不计其他成本，加价率为 20÷80＝25%，销售毛利率为 20÷100＝20%。听到“利润有二成”，先请对方写出分母和已扣费用。</p>
+<h3 id="library-02--09-古兰经第二章第-282-节今天收货下个月付款谁来记">09　《古兰经》第二章第 282 节｜今天收货，下个月付款，谁来记？</h3>
+<p><strong>出处</strong>　<a href="https://quran.com/2/282" rel="noopener noreferrer" target="_blank">《古兰经》黄牛章 2:282，阿拉伯语及英译</a>。</p>
+<p>该节对定期债务的记录、公允书写、负有义务一方的口述和见证作出规范，并另谈即时交易。这里可观察的是对时间、责任和可举证性的重视。宗教规范不能证明当时所有商人都如此操作，也不决定今天某份合同的法律效力。</p>
+<p><strong>试一试</strong>　双方各自在看不到对方答案时写下应付总额、已付额、剩余金额、到期日和验收条件。比较结果，统计有几项说法不一。仍未谈定的条件保留为空。</p>
+<h3 id="library-02--10-古亚述商队泥板账写在账本上的总数也可能算错">10　古亚述商队泥板账｜写在账本上的总数，也可能算错</h3>
+<p><strong>出处</strong>　<a href="https://www.metmuseum.org/art/collection/search/325851" rel="noopener noreferrer" target="_blank">纽约大都会艺术博物馆藏《商队账目》，藏号 66.245.10，约公元前 20–19 世纪</a>。书写者未署名于馆藏说明。数据依馆方释读。</p>
+<p>账上有锡、纺织品和青金石，还记着向导、驴、装备、饲料等费用。泥板上记载应付给商人 Imdi-ilum 的白银为 1 米纳 50 舍客勒白银，馆方按明细复算得到 1 米纳 48 又 5/6 舍客勒。相差 1 又 1/6 舍客勒。这个差额能提示复核，不能据此认定有人作弊。应付结余也不能当成这趟生意的利润。</p>
+<p><strong>试一试</strong>　先遮住一份平台结算单的总额，独立相加成交、退款、补贴、服务费与其他扣款，再拿结果去对银行到账。若有差额，先检查结算期间、延迟入账与舍入。</p>
+<h3 id="library-02--11-丹尼尔笛福英国商人全书第二十章当掌柜不在其他人能否接手">11　丹尼尔·笛福《英国商人全书》第二十章｜当掌柜不在，其他人能否接手？</h3>
+<p><strong>出处</strong>　<a href="https://www.gutenberg.org/cache/epub/14444/pg14444-images.html" rel="noopener noreferrer" target="_blank">Daniel Defoe，The Complete English Tradesman，1839 年版，第二十章，商人记账与盘店</a>。检索 <code>CASTING UP HIS SHOP</code> 可定位。</p>
+<p>笛福写到一个掌柜去世后留下的难题。许多顾客持有收据，掌柜或伙计收过款，账簿却漏了记录。遗产执行人难以证明谁还欠多少。书中这人去世时仍然富有，正好提醒读者，一个人赚钱的经历并不能给他的每一种做法背书。这是作者叙述的案例，缺少可独立审计的全套原账。</p>
+<p><strong>试一试</strong>　用虚构姓名做五笔模拟订单，请另一人只看台账回答谁欠钱、何时到期、哪笔退过款。每一个必须打电话问掌柜才能回答的问题，都可以改成一列记录。</p>
+<h2 id="library-02--四-回到那辆车">四　回到那辆车</h2>
+<p>司机可能按趟收运费，代卖者可能只收约定服务费，商贩可能承担卖不掉的损失。把三人的账混在一起，连“赚了两成”的主语都找不到。</p>
+<p><strong>课后核查表</strong>　以下成本是教学预算，默认使用已有资料与工具。收益仅指能得到的可检查结果，所有练习均未建立增收因果关系。</p>
+<table>
+<thead>
+<tr>
+<th>练习</th>
+<th>时间与新增现金</th>
+<th>可验收成果</th>
+<th>证据范围与停手条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01–04 两地报价与等待</td>
+<td>30–60 分钟，线上询价 0 元</td>
+<td>一张同规格净回款表，算出能接受的最高运费</td>
+<td>原典启发与条件推导。缺真实收购价时不推利润</td>
+</tr>
+<tr>
+<td>05–07 合伙与代卖分账</td>
+<td>两人各约 20 分钟，0 元</td>
+<td>两份独立填写的风险表和一张分账清单</td>
+<td>历史个案与模拟练习。分歧未解时不据此出资</td>
+</tr>
+<tr>
+<td>08–09 分母与付款核对</td>
+<td>约 15 分钟，0 元</td>
+<td>能复述一项比率与一笔尾款的计算依据</td>
+<td>规范文本与算术。不能推出通行费率或法律结论</td>
+</tr>
+<tr>
+<td>10–11 复算与交接</td>
+<td>约 30 分钟，0 元</td>
+<td>结算差异金额与待补字段</td>
+<td>一件馆藏及一则作者叙述。不可据此估算行业差错率</td>
+</tr>
+</tbody>
+</table>
+<p><strong>最后一道题</strong>　请从这些材料中找出一位商人连续五年的年均净利润率。正确答案是资料不足。认清证据缺口，也是读懂财富史的一部分。</p></article><article id="library-03"><div class="part">原典读本　 /　13　·　22</div><h1 id="library-03--现代思想读本-怎样为一个问题找到两种解释">现代思想读本　怎样为一个问题找到两种解释？</h1>
+<p>一个人为摆摊买了一辆车。它是一件财产，也可能是一份工作。车更好，生意就会更好吗？先选一副适合的眼镜。费雪会帮助我们分开车的价值和用车挣到的钱。斯密会把注意力引向生意能做到多远。科斯让我们计算自己养车与临时叫车的全部代价。换一种理论，就换了一批要核实的事实。</p>
+<p>以下按问题选读。每项都标明阅读位置和用途。文中的现代检验是编者设计，不是原作者研究过的项目。</p>
+<h2 id="library-03--一-为什么专业分工有时挣钱有时养不活人">一　为什么专业分工有时挣钱，有时养不活人？</h2>
+<h3 id="library-03--01-亚当斯密市场能养活多细的分工">01　亚当·斯密｜市场能养活多细的分工？</h3>
+<p><a href="https://www.gutenberg.org/files/3300/3300-h/3300-h" rel="noopener noreferrer" target="_blank">《国富论》第一篇第一至第三章、第八章</a>。把制针工场的分工和小地方很难只干一种工作的处境连着读。再读工资谈判，看看同样的增产为何可能有不同的分配。现代检验可以数一数，在经营半径内，有多少家餐馆真的愿意按月购买专门的菜单摄影服务。全城人口不能代替付费客户数。</p>
+<h3 id="library-03--02-卡尔马克思一笔交易从哪里开始到哪里结束">02　卡尔·马克思｜一笔交易从哪里开始，到哪里结束？</h3>
+<p><a href="https://www.marxists.org/chinese/marx/capital/04.htm" rel="noopener noreferrer" target="_blank">《资本论》第一卷第四章第一、二节</a>。比较卖掉商品换取所需物品的过程，与先垫付货币、最终希望收回更多货币的过程。作者还追问单纯流通能否解释价值增殖。用来读账时，沿一次进货追到结算，再记录劳动、损耗与未出售存货。这个记录练习不能替代原著关于价值来源的论证。</p>
+<h3 id="library-03--03-罗纳德科斯为什么不把每一道工序都外包">03　罗纳德·科斯｜为什么不把每一道工序都外包？</h3>
+<p><a href="https://onlinelibrary.wiley.com/doi/10.1111/j.1468-0335.1937.tb00002.x" rel="noopener noreferrer" target="_blank">《企业的性质》1937 年，第二节</a>及<a href="https://wiki.santafe.edu/images/images/1/1c/Coase1937nature.of.the.firm.pdf#page=5" rel="noopener noreferrer" target="_blank">原文扫描</a>。发现报价、协商和执行交易都要付代价，组织内部也有管理成本。试着把等司机、对账和处理破损的时间加回叫车费用。仅凭自购车辆的单次油费低，无法判断应当买车。</p>
+<h3 id="library-03--04-弗里德里希哈耶克价格里藏着谁的消息">04　弗里德里希·哈耶克｜价格里藏着谁的消息？</h3>
+<p><a href="https://www.econlib.org/library/Essays/hykKnw.html" rel="noopener noreferrer" target="_blank">《知识在社会中的运用》1945 年，锡的例子</a>。价格变化能让并不知道全部原因的人调整用途。它不会替你区分短时断供、永久替代和报价失真。若某原料突然变贵，分别记录成交、交货周期和替代材料，别只收藏最高报价。</p>
+<h3 id="library-03--05-埃莉诺奥斯特罗姆共用一辆车谁来安排最后一个时段">05　埃莉诺·奥斯特罗姆｜共用一辆车，谁来安排最后一个时段？</h3>
+<p><a href="https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf" rel="noopener noreferrer" target="_blank">2009 年诺贝尔奖演讲《超越市场与国家》</a>。尼泊尔灌溉等研究提示，资源条件、使用规则和监督方式需要配合。借来讨论共享设备，可以让每位使用者分别写下如何排班、出故障谁付修理费。灌溉研究不能直接证明三个人合伙买车就省钱。</p>
+<h2 id="library-03--二-为什么我会做不一定换来有人买">二　为什么“我会做”不一定换来“有人买”？</h2>
+<h3 id="library-03--06-加里贝克尔训练改变了什么">06　加里·贝克尔｜训练改变了什么？</h3>
+<p><a href="https://www.nber.org/books-and-chapters/human-capital-theoretical-and-empirical-analysis-special-reference-education-first-edition" rel="noopener noreferrer" target="_blank">《人力资本》1964 年第一版，第一部分在职训练</a>。辨认技能在别处有多少用途。换一套软件、一个雇主、一个客户再做同样的任务，观察可以带走的能力。原书的美国历史样本不能代替今天本地的岗位收益。</p>
+<h3 id="library-03--07-迈克尔斯彭斯陌生人凭什么相信">07　迈克尔·斯彭斯｜陌生人凭什么相信？</h3>
+<p><a href="https://www.nobelprize.org/uploads/2018/06/spence-lecture.pdf" rel="noopener noreferrer" target="_blank">诺贝尔奖演讲《Signaling in Retrospect and the Informational Structure of Markets》</a>，读教育信号及不同类型取得信号的成本。若证书人人付钱即可取得，用人方可能另找区分能力的方法。请真实用人方指出他们实际核查什么，不能由理论断定证书一律无用。</p>
+<h3 id="library-03--08-乔治阿克洛夫为什么好货也难卖好价">08　乔治·阿克洛夫｜为什么好货也难卖好价？</h3>
+<p><a href="https://pims.math.ca/files/Akerlof1970.pdf" rel="noopener noreferrer" target="_blank">《“柠檬”市场》1970 年，汽车市场例子</a>。观察不到质量的买方会根据预期出价，卖方构成又会随报价变化。把“我技术很好”换成可复核的验收条件，是可尝试的推论。保证金、保修等措施本身也会带来成本和风险。</p>
+<h3 id="library-03--09-格里高利曼昆决策只改变哪一小部分">09　格里高利·曼昆｜决策只改变哪一小部分？</h3>
+<p><a href="https://www.cengage.com/resource_uploads/downloads/0324236956_122427.pdf" rel="noopener noreferrer" target="_blank">《经济学原理》第一章配套教学材料</a>，读取舍、机会成本和边际变化。例题是今天晚上要不要多送一趟货。已付且无法收回的昨天广告费，与这趟新增的油费要分开。到了下月续费时，广告费又会变成可以改变的支出。</p>
+<h2 id="library-03--三-一门生意值多少钱哪些数字不能假装知道">三　一门生意值多少钱，哪些数字不能假装知道？</h2>
+<h3 id="library-03--10-欧文费雪存量和流量">10　欧文·费雪｜存量和流量</h3>
+<p><a href="https://www.econlib.org/library/YPDBooks/Fisher/fshPPM.html?chapter_num=5" rel="noopener noreferrer" target="_blank">《货币的购买力》开篇第 3 节，磨坊小麦例子</a>。卖车所得现金与每周送货收入分两栏。卖掉资产可以暂时改善现金状况，却可能减少未来取得收入的工具。</p>
+<h3 id="library-03--11-弗兰克奈特数字可以算概率从哪里来">11　弗兰克·奈特｜数字可以算，概率从哪里来？</h3>
+<p><a href="https://www.econlib.org/library/Knight/knRUP.html?chapter_num=3" rel="noopener noreferrer" target="_blank">《风险、不确定性与利润》第一章与第七章线索</a>。能按稳定频率估计的损失和难以得到可靠频率的首次决策，要区别对待。后者可先列三种情形，再写“什么观察会改变判断”，没有数据就不要擅填精确概率。</p>
+<h3 id="library-03--12-丹尼尔卡尼曼与阿莫斯特沃斯基进价会不会困住卖家">12　丹尼尔·卡尼曼与阿莫斯·特沃斯基｜进价会不会困住卖家？</h3>
+<p><a href="https://kahneman.scholar.princeton.edu/sites/g/files/toruqf3831/files/kahneman/files/prospect_theory.pdf" rel="noopener noreferrer" target="_blank">《前景理论》1979 年，价值函数与参照点</a>。先写下今天释放仓位的好处，再问“如果手上没有货，我愿意按今天有人出的价格买进吗？”这是诊断问题。继续持有也可能源于真实需求预期，不能仅凭不卖就诊断心理偏差。</p>
+<h3 id="library-03--13-格雷厄姆与巴菲特估计可能错多少">13　格雷厄姆与巴菲特｜估计可能错多少？</h3>
+<p>《聪明的投资者》末章的安全边际原则，这里通过<a href="https://www.berkshirehathaway.com/letters/1990.html" rel="noopener noreferrer" target="_blank">巴菲特 1990 年股东信中的明确引用</a>定位，属于转引。<a href="https://www.berkshirehathaway.com/letters/1992.html" rel="noopener noreferrer" target="_blank">1992 年股东信</a>讨论价值、估计范围和价格。课堂上可以先估计一件商品能跌价多少，再问最大的误差来自哪一个假设。不同损失分布不能套用同一个折扣。</p>
+<h3 id="library-03--14-查理芒格估值究竟是谁的判断">14　查理·芒格｜估值究竟是谁的判断？</h3>
+<p><a href="https://www.berkshirehathaway.com/wesco/cm1999.pdf#page=7" rel="noopener noreferrer" target="_blank">1999 年 Wesco 股东信第 7 页</a>。芒格给出自己对每股内在价值 286 美元的估计，并列出年末股价 245 美元。用估值作分母，差约 14.3%。成交价格是历史记录，估值是当事人的判断。拿两个数相减不会使估值自动变成客观事实。再读<a href="https://www.berkshirehathaway.com/letters/2014ltr.pdf#page=38" rel="noopener noreferrer" target="_blank">伯克希尔 2014 年股东信中芒格的回顾</a>，理解组织安排和经理自主权。同一公司的成功经验要和其他类型组织比较。</p>
+<h3 id="library-03--15-纳西姆塔勒布与康斯坦丁桑迪斯谁会为判断错误买单">15　纳西姆·塔勒布与康斯坦丁·桑迪斯｜谁会为判断错误买单？</h3>
+<p><a href="https://arxiv.org/abs/1308.0958" rel="noopener noreferrer" target="_blank">《The Skin In The Game Heuristic for Protection Against Tail Events》2013 年预印本</a>。关注信息不透明和少见巨大损失下的代理问题。给推销方、付款方、承诺方分别填入成功收入和失败损失；即便有人共同出资，项目仍可能同亏。</p>
+<h3 id="library-03--16-纳瓦尔成品能重复卖人的时间能重复用吗">16　纳瓦尔｜成品能重复卖，人的时间能重复用吗？</h3>
+<p><a href="https://nav.al/product-media" rel="noopener noreferrer" target="_blank">本人网站《Product and Media are New Leverage》</a>，从产品、内容和软件可扩散的特性讲起。这是实践者的命题。把每一百名新增顾客需要的人工服务和获客支出写出来，再去读第七章。引用依据是本人公开谈话，无需把二次编选的语录当成独立实验。</p>
+<h2 id="library-03--四-怎样判断这些读物有没有用">四　怎样判断这些读物有没有用？</h2>
+<p>McKenzie 与 Woodruff 的<a href="https://economics.unibocconi.eu/sites/default/files/files/media/attachments/BusinessPracticesinSmallFirms_19021920150225101631.pdf" rel="noopener noreferrer" target="_blank">小企业研究早期论文</a>把营销、采购与存货、记录、财务计划拆成可回答的问题，并在多个国家的调查中分析管理实践与经营表现的联系。基础能力和其他差异也可能共同影响结果。先学它如何把“会做生意”变成可观察的行为，再判断某项做法是否改善了自己的经营。</p>
+<p><strong>对读作业｜D，45 分钟，0 元。</strong> 任选同一问题的两篇原文。分别写下作者在解释什么、需要观察什么、什么事实会让你放弃解释。以“课后收入上升”为例，能力提高和雇主更愿意相信你都可能成立。若只有一次涨薪记录，就保留两个解释。交付物是一页带两条原文出处的判断记录，练习本身没有经过增收效果试验。</p></article><article id="guide-01"><div class="part">实作手册　 /　14　·　22</div><h1 id="guide-01--01-上班为什么容易有收入难有积累">01　上班为什么容易有收入，难有积累</h1>
+<p><strong>统计</strong>　2025 年全国居民人均可支配收入中，工资性收入占 56.6%，经营净收入占 16.7%，财产净收入占 8.0%。工资仍是最大的收入来源。这张表按全体居民平均，包含没有工作的人，不能用来推算某个打工人或某个老板挣多少。<a href="https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962321.html" rel="noopener noreferrer" target="_blank">国家统计局 · 居民收支</a></p>
+<p><a href="https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html" rel="noopener noreferrer" target="_blank">城镇单位工资调查</a>给出 2025 年城镇私营单位就业人员年平均工资 71,590 元。除以 12 约为 5,966 元，是税前平均数。另看<a href="https://www.stats.gov.cn/zwfwck/sjfb/202604/t20260430_1963472.html" rel="noopener noreferrer" target="_blank">农民工监测调查</a>，制造业月均 5,126 元，住宿餐饮业 4,208 元。两组人群有交叉。行业差额里混有地区、工时和技能差异，换行业没有保底涨幅。</p>
+<p><strong>拆一张工资单。</strong> 假设月到手 6,000，日常支出 4,500，全年看牙、返乡、维修等另花 12,000。每月看起来剩 1,500，一年实际只留 6,000。到手涨 10% 且开销不变，年结余就到 13,200。若为涨薪每月多付 700 房租和通勤，结余反降到 4,800。</p>
+<p>工资积累慢，常见原因有三种。固定开销占比高，意外支出能吃掉几个月结余。计时岗位多干一小时只多一小时报酬，精力有上限。固定薪资岗位即使改进了流程，收益也可能全部留在企业。对应的动作分别是重谈大额固定支出、提高单位时间收入、在承担额外职责前谈清奖金或晋升条件。</p>
+<p><strong>比较时给老板也发工资。</strong> 店主一年剩 12 万，夫妻两人全职，按当地各自可找到的岗位每人每月 5,000 计，全年劳动价值就有 12 万。若还压了 20 万资金，尚未获得额外的资本回报。家庭成员的劳动也要入账。</p></article><article id="guide-02"><div class="part">实作手册　 /　15　·　22</div><h1 id="guide-02--02-第一桶金到底需要多少">02　第一桶金到底需要多少</h1>
+<p>先写用途。换工作需要撑过空档期，做订单需要覆盖先付款后收钱的时间差。凑够十万没有自动解锁生意的作用。</p>
+<ol>
+<li><strong>四周现金表。</strong> 每周末余额＝周初可用钱＋确定到账－必须支付。把房租、最低必要生活费、还款和家属支出写到实际日期。周内也必须逐日检查，首次出现负数前就要解决缺口。未签单、未收尾款都先按零算。</li>
+<li><strong>缓冲金。</strong> 先覆盖一个月必要支出，再按可能失去收入的时长扩大。举例，必要开销 3,500，预计找工两个月、入职后一个月发薪，需 10,500。家里只有一个收入来源时再做一次更长空档的测算。</li>
+<li><strong>试错金。</strong> 可动用存款减去缓冲金和已知大额支出，最低按零。存款 15,000，预留 10,500 和下学期 3,000，只剩 1,500。第一轮只拿其中 150，剩余留给后续验证。借款额度不计入。</li>
+<li><strong>单列债务。</strong> 按合同列余额、综合年化成本、每月到期日和提前还款费用。若现金表已为负，先联系债权方确认安排，暂停付费试验。别把尚未成交的利润当还款来源。</li>
+</ol>
+<p><strong>演算</strong>　从零开始，假设结余恒定、无利息、无中途支取，向上取整到月。目标是余额，三列不用相加。</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">月净结余</th>
+<th style="text-align: right;">1 万</th>
+<th style="text-align: right;">3 万</th>
+<th style="text-align: right;">10 万</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">200</td>
+</tr>
+<tr>
+<td style="text-align: right;">1,500</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">67</td>
+</tr>
+<tr>
+<td style="text-align: right;">3,000</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">34</td>
+</tr>
+<tr>
+<td style="text-align: right;">5,000</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">20</td>
+</tr>
+</tbody>
+</table><form id="fund"><small>课堂演算　/　仅在本机计算</small>
+<h3>本金还要存几个月？</h3><p>全部金额以元为单位，假设每月结余不变，不计利息或额外支取。</p><div class="fields"><label>已有本金<input type="number" required min="0" max="1000000000" step="0.01" value="0"></label><label>目标本金<input type="number" required min="0" max="1000000000" step="0.01" value="100000"></label><label>月到手<input type="number" required min="0" max="1000000000" step="0.01" value="6000"></label><label>月常规支出<input type="number" required min="0" max="1000000000" step="0.01" value="4500"></label><label>年不定期开支<input type="number" required min="0" max="1000000000" step="0.01" value="12000"></label></div>
+<output aria-live="polite"></output><button type="reset">恢复例题</button></form>
+<p><strong>每月发薪后做一次。</strong> 从过去 12 个月账单删掉自己账户之间的转账、借款到账和重复记录的信用卡还款。单列不定期支出除以 12。先把预计结余转到单独账户，月底记录转回多少。连续两个月转回就重算预算。卖掉闲置能缩短起步时间，只计入期初现金一次。</p></article><article id="guide-03"><div class="part">实作手册　 /　16　·　22</div><h1 id="guide-03--03-先给自己的劳动重新找价">03　先给自己的劳动重新找价</h1>
+<p><strong>七天询价法｜现金预算 0 元，约 5 小时。</strong> 用同一座城市、同一通勤圈的 10 个当前岗位和 10 个相邻岗位做表。记录底薪、浮动部分达标人数、试用期、轮班、社保福利、通勤和住宿。找至少 3 位实际从业者核对淡季到手。招聘页上限单列，不进预算。</p>
+<ul>
+<li>仓库拣货想转库存管理，用虚构数据做一张盘点差异表，能说明差异如何追查。</li>
+<li>餐饮前厅想做店长助理，做一张高峰排班表，写清少一个人时如何调整。</li>
+<li>文员想做运营，拿公开商品页整理十条客户疑问，交付一版改写前后的问答。</li>
+</ul>
+<p>面试可问「上个月这个岗位普通新人实际拿到多少？哪部分要过试用期才有？上下班前后还有哪些固定工作？」给原单位谈薪可用「这两个月我把每周对账从六小时降到三小时，能否约定下月按差错率和节省工时验收，达标后调到哪个薪档？」</p>
+<p><strong>算到小时。</strong> 老工作到手 6,000，工作相关支出 400，含通勤 200 小时，净时薪 28。新工作到手 7,200，相关支出 1,000，含通勤 250 小时，净时薪 24.8。每月多留 600，要多给 50 小时，相当于新增每小时 12 元。急需现金和需要照护家人会得出不同选择。另列福利差额与搬家一次性成本。</p>
+<p><strong>报班前做反向验证。</strong> 先把样品投给 5 家真实雇主。若反馈都卡在经验，优先争取小任务。若确实要求某证，先核实发证机构、考试费和招聘方是否认可。课程 3,000 加 80 小时学习，按每小时 25 算，共 5,000。若到手每月只多 500，成功转岗后还要 10 个月回本，失败时没有这笔增量。</p></article><article id="guide-04"><div class="part">实作手册　 /　17　·　22</div><h1 id="guide-04--04-找生意从别人上次花的钱查起">04　找生意，从别人上次花的钱查起</h1>
+<p>先圈定自己能服务的边界，例如骑车 15 分钟内的店铺，或自己熟悉的一类网店。以下流程一周能跑完，现金预算 0–100 元。只看公开信息，联系有明确需求或愿意交流的人。</p>
+<table>
+<thead>
+<tr>
+<th>去哪看</th>
+<th>留下什么</th>
+<th>最容易看错的地方</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>美团、大众点评的近期低分评价</td>
+<td>反复出现的迟到、加价、排队、清单不清</td>
+<td>抱怨的人未必掌握采购权</td>
+</tr>
+<tr>
+<td>闲鱼、本地群公开求助</td>
+<td>发布日期、位置、期限、预算、是否已解决</td>
+<td>挂牌价和「想要」都不能证明成交</td>
+</tr>
+<tr>
+<td>抖音、快手、小红书同城搜索</td>
+<td>搜「城市＋服务＋急求／踩坑／多少钱」，分开买家和同行</td>
+<td>同一营销号矩阵可能重复发</td>
+</tr>
+<tr>
+<td>招聘网站、商户门口招聘贴</td>
+<td>反复招聘的具体任务、工作时段、负责人</td>
+<td>全职岗位不一定愿意外包</td>
+</tr>
+<tr>
+<td>政府采购成交公告</td>
+<td>验收单位、交付数量、含税总价、资质</td>
+<td>大合同含管理和售后，不能直接套个人报价</td>
+</tr>
+</tbody>
+</table>
+<p><strong>访谈只问过去。</strong>「上一次怎么解决的？花了多少？找了多久？谁最后付款？最麻烦的是哪一步？下次什么时候还需要？」把原话和自己的推测分栏。不要索要含隐私的订单截图。</p>
+<p><strong>示例。</strong> 三家店都说想做短视频。甲店只想免费试试，乙店已有员工，丙店每月换菜单都得重新拍照，周四就得上线。先给丙店报五张菜单图的价。若老板只愿意为上架后的完整页面付钱，下一轮就测试含上架指导的套餐，保留顾客自己登录操作。</p>
+<p><strong>证据由弱到强。</strong> 播放量 → 明确询价 → 接受范围与报价 → 实际付款 → 验收回款 → 按原价复购或转介绍。一次试单证明有人买。连续记录不同客户、淡旺时段和全部成本，才能判断能否持续。</p></article><article id="guide-05"><div class="part">实作手册　 /　18　·　22</div><h1 id="guide-05--05-拆解赚钱视频与真实价格">05　拆解赚钱视频与真实价格</h1>
+<h3 id="guide-05--一条视频能证明什么">一条视频能证明什么</h3>
+<ul>
+<li><a href="https://www.bilibili.com/video/BV1n24y1L7so/" rel="noopener noreferrer" target="_blank">B站 · 小鱼摆摊日记</a>的标题自报当天收入 599 元、成本两位数。即便假设材料费 90 元，差额 509 元里仍可能有摊位、往返、损耗、备货工时。要追问同月有多少天没出摊、多少次没卖完。</li>
+<li><a href="https://www.douyin.com/video/7472618086156340537" rel="noopener noreferrer" target="_blank">抖音 · 炒饭摊</a>的评论有人拿 2,800 元销售额和每份 13 元质疑产能。这是评论里的假设，未核实为摊主实收。按约 215 份、每份独占一个灶 5 分钟，需近 18 个灶时。若能一锅做三份或有多个灶，结论就会变。现场应记连续半小时出了几锅、每锅几份、几个人忙。</li>
+<li><a href="https://news.cctv.cn/2025/02/16/ARTIz4zOWnLPXmoB1ZOjUJgJ250216.shtml" rel="noopener noreferrer" target="_blank">央视网转载采访</a>中，有人通过小红书和朋友圈获客。受访者提到服务约 40 分钟，连交通约一小时，高峰日接 11 单。报道还列出按距离收费的实例。不能拿不同人的最高单价乘最高单量，再乘 30 天。</li>
+<li><a href="https://ir.kuaishou.com/zh-hans/news-releases/news-release-details/kuaishoukejifabu2025niandisijidujiquanniancaiwuyeji" rel="noopener noreferrer" target="_blank">快手业绩公告</a>披露 2025 年第四季度电商 GMV 为 5,218 亿元。<a href="https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962323.html" rel="noopener noreferrer" target="_blank">国家统计局</a>公布同年全年实物商品网上零售额为 130,923 亿元。周期和范围均不同，不能直接相除估市场份额。两者都没告诉你新开店的利润中位数。</li>
+</ul>
+<p><strong>看完视频先写一行。</strong> 谁在付钱｜购买什么｜展示的是下单、结算还是利润｜几个人干｜总共几小时｜退货后剩多少｜作者还卖课、设备或加盟吗。没有披露就填「未知」，尤其别把未知成本填成零。</p>
+<h3 id="guide-05--四种价格不能混用">四种价格不能混用</h3>
+<table>
+<thead>
+<tr>
+<th>证据</th>
+<th>查到的数字</th>
+<th>能拿来做什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.wuhuyouth.gov.cn/zlzx/cgggl/8984337.html" rel="noopener noreferrer" target="_blank">芜湖团市委 2026 年成交公告</a></td>
+<td>4K 半天单机位短视频含制作 900 元/条，固定机位录制 500 元/次</td>
+<td>比较交付内容。年度服务合同单价不保证单量，也不代表个人净得</td>
+</tr>
+<tr>
+<td><a href="https://zx.fuzhou.gov.cn/zz/csfz/fzdt/202502/t20250214_4976090.htm" rel="noopener noreferrer" target="_blank">福州晚报 2025 年 2 月走访</a></td>
+<td>一名消费者节前每小时付七八十，节后 50 元</td>
+<td>提醒分别询问节日和平日价。消费者付费还要扣中介等费用</td>
+</tr>
+<tr>
+<td><a href="https://www.meituan.com/news/NN241225047010288" rel="noopener noreferrer" target="_blank">美团 2024 年披露</a></td>
+<td>三四五线城市高频普通众包骑手月均 5,720 元</td>
+<td>限定高频人群，不能套给晚间兼职。记录等单、车辆租金、电费、维修和返程</td>
+</tr>
+<tr>
+<td><a href="https://pgy.xiaohongshu.com/help/list?id=97&amp;userType=1" rel="noopener noreferrer" target="_blank">小红书蒲公英帮助中心</a></td>
+<td>平台考察笔记合规及接单表现等</td>
+<td>了解合作规则。不能用粉丝数直接换算商单收入</td>
+</tr>
+</tbody>
+</table>
+<p><strong>自己做一次小调查。</strong> 选一个城市和服务，按「收入」「亏了」「退坑」「淡季」「复购」各取前 5 条不同作者内容，记搜索日期和排序方式。另找 5 个本地商户公开报价，注明最低时长、上门费、节日费。按同一规格比较，保留最低、中位、最高和缺失项。搜索排序有偏，不能拿 25 条样本算行业成功率。</p></article><article id="guide-06"><div class="part">实作手册　 /　19　·　22</div><h1 id="guide-06--06-八张低成本试单卡">06　八张低成本试单卡</h1>
+<p>以下全是<strong>演算</strong>，用于设计报价。除明确引用的案例外，没有当地行情依据。假设已有基本工具和相应技能。每单暂余＝售价减单笔支出，尚需扣固定费、税费及自己的劳动。总时间包括找客、沟通、出行、交付与售后分摊。先拿自己的真实替代时薪作比较。</p>
+<table>
+<thead>
+<tr>
+<th>试单内容</th>
+<th style="text-align: right;">首轮额外支出上限</th>
+<th style="text-align: right;">售价－单笔支出</th>
+<th style="text-align: right;">总用时</th>
+<th style="text-align: right;">暂余/小时</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>邻里基础保洁 2 小时</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">100－15</td>
+<td style="text-align: right;">3 小时</td>
+<td style="text-align: right;">28.3</td>
+</tr>
+<tr>
+<td>近距离上门喂猫</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">40－6</td>
+<td style="text-align: right;">1 小时</td>
+<td style="text-align: right;">34</td>
+</tr>
+<tr>
+<td>五张门店菜品图</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">150－20</td>
+<td style="text-align: right;">3 小时</td>
+<td style="text-align: right;">43.3</td>
+</tr>
+<tr>
+<td>一条口播粗剪</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">120－10</td>
+<td style="text-align: right;">3 小时</td>
+<td style="text-align: right;">36.7</td>
+</tr>
+<tr>
+<td>整理一张库存表</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">200－10</td>
+<td style="text-align: right;">4 小时</td>
+<td style="text-align: right;">47.5</td>
+</tr>
+<tr>
+<td>二手闲置代卖一件</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">60－15</td>
+<td style="text-align: right;">2 小时</td>
+<td style="text-align: right;">22.5</td>
+</tr>
+<tr>
+<td>小店商品信息更新</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">180－10</td>
+<td style="text-align: right;">4 小时</td>
+<td style="text-align: right;">42.5</td>
+</tr>
+<tr>
+<td>活动现场签到协助</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">160－20</td>
+<td style="text-align: right;">6 小时</td>
+<td style="text-align: right;">23.3</td>
+</tr>
+</tbody>
+</table>
+<h3 id="guide-06--a-基础保洁适合有固定整段空闲的人">A　基础保洁｜适合有固定整段空闲的人</h3>
+<p>从邻里明确发布的日常清洁需求切入。让客户先描述面积、油污和工具，列出两小时内的优先顺序，结束一起验收。不做高空、拆机或不熟悉的特殊材质。试完三单，若路上和等候超过总工时三分之一，缩小半径或约同楼连单。向满意客户询问两周后是否需要同一时段。</p>
+<h3 id="guide-06--b-上门喂猫只适合有照护经验的人">B　上门喂猫｜只适合有照护经验的人</h3>
+<p>先和主人共同走一遍进出门、食水、猫砂和异常联系流程，约定钥匙或临时密码交接、紧急联系人与费用授权。按小区排路线，交付约定的记录，未经同意不公开住宅画面。拒绝超出能力的用药和高风险照护。若每单增加半小时路程，表中时薪降为 22.7 元。节后单独测需求。</p>
+<h3 id="guide-06--c-门店图片先找正在换菜单的商户">C　门店图片｜先找正在换菜单的商户</h3>
+<p>用自有物品拍一套样例。给店主列五个品名、画面比例、交图日、使用范围及一次集中修改。菜品由商家准备，补拍另议。若询价多却不买，问最近一次更新菜单是自己拍还是外包。若大多自己拍，换找有多平台尺寸需求的店。</p>
+<h3 id="guide-06--d-粗剪适合熟悉剪辑的人">D　粗剪｜适合熟悉剪辑的人</h3>
+<p>从规律更新但近期积压素材的创作者找需求。报价限定原片不超 10 分钟、成片 60 秒、删停顿加校对字幕、一次修改。先确认素材授权，发小样确认风格。连续两单超过 4 小时，拆出字幕精校或多版本费用。客户要求保证播放量则放弃这单。</p>
+<h3 id="guide-06--e-库存表适合会表格懂业务的人">E　库存表｜适合会表格、懂业务的人</h3>
+<p>找仍在手工汇总进销存的商户。用 20 行虚构数据展示期初＋入库－出库和负库存提示。首单限制一张表、一种来源、一次演示。让客户独立录入一笔退货验收。不要直接改唯一原件。若每周要你重做，另报维护费。涉及真实敏感数据先谈授权、脱敏和删除时间。</p>
+<h3 id="guide-06--f-闲置代卖先卖自己的三件闲置">F　闲置代卖｜先卖自己的三件闲置</h3>
+<p>记录清洁、问答、打包、寄件和退货时间。再跟熟人约定最低到手价、瑕疵、运费、退货和结算日。例中 60 元只是代卖服务费，货主的钱单列。未验证成交前不批量收货。低价单聊天过久可改成同类打包，来源不清、无法鉴真的物品不接。</p>
+<h3 id="guide-06--g-商品信息更新适合细心的运营人员">G　商品信息更新｜适合细心的运营人员</h3>
+<p>从商家公开页面找规格冲突、过期活动或遗漏信息，询问是否有批量更新计划。按十个商品约定字段，交付前后对照表，由商家确认价格并自行发布。若需要每天改价，按频次重报。刷评、虚构功效、索要他人账号的需求直接拒绝。</p>
+<h3 id="guide-06--h-活动协助需要短期现金时先问结算">H　活动协助｜需要短期现金时先问结算</h3>
+<p>找可核实主办方的展会、会议和门店活动，确认现场负责人、签到点、撤场时间、餐补、加时单价、结款人和日期。记录实际到场与离场。两次拖款就暂停新班次。要求垫资做任务、交解冻费时立即停止。<a href="https://tg.china-embassy.gov.cn/chn/lsfw/null/202507/P020250717645467572074.pdf#page=41" rel="noopener noreferrer" target="_blank">反诈资料 · 刷单做任务</a></p></article><article id="guide-07"><div class="part">实作手册　 /　20　·　22</div><h1 id="guide-07--07-三笔账决定能不能扩大">07　三笔账决定能不能扩大</h1>
+<h3 id="guide-07--先算一单再算一个月">先算一单，再算一个月</h3>
+<p>假设接小店拍摄，每单 300，交通 20、渠道费 30、耗材 10、长期平均返工现金支出 20。每单贡献 220。月固定费用 600，每单 4 小时，每月另有 10 小时无订单的推广和记账。自己时间按 35 元/小时计。暂忽略税费。</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">月订单</th>
+<th style="text-align: right;">扣固定费后余款</th>
+<th style="text-align: right;">总小时</th>
+<th style="text-align: right;">实际每小时余款</th>
+<th style="text-align: right;">再扣自己工时价值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">2.73</td>
+<td style="text-align: right;">−710</td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">1,160</td>
+<td style="text-align: right;">42</td>
+<td style="text-align: right;">27.62</td>
+<td style="text-align: right;">−310</td>
+</tr>
+<tr>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">2,040</td>
+<td style="text-align: right;">58</td>
+<td style="text-align: right;">35.17</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">3,800</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">42.22</td>
+<td style="text-align: right;">650</td>
+</tr>
+</tbody>
+</table><form id="shop"><small>课堂演算　/　仅在本机计算</small>
+<h3>每月接几单才值得做？</h3><p>假设当月完工并全部收款。每单成本含渠道、耗材、退款损耗及适用税费。额外工时包括未成交的推广时间。</p><div class="fields"><label>每单售价<input type="number" required min="0" max="1000000000" step="0.01" value="300"></label><label>每单成本<input type="number" required min="0" max="1000000000" step="0.01" value="80"></label><label>月固定费<input type="number" required min="0" max="1000000000" step="0.01" value="600"></label><label>每单小时<input type="number" required min="0.01" max="1000000000" step="0.01" value="4"></label><label>月额外工时<input type="number" required min="0" max="1000000000" step="0.01" value="10"></label><label>目标时薪<input type="number" required min="0" max="1000000000" step="0.01" value="35"></label><label>月可用小时<input type="number" required min="0" max="1000000000" step="0.01" value="40"></label><label>预计月单量<input type="number" required min="0" max="1000000000" step="1" value="8"></label></div>
+<output aria-live="polite"></output><button type="reset">恢复例题</button></form>
+<p>只覆盖固定费需要 3 单。给自己算工资后，需要向上取整的 (600＋10×35)÷(220－4×35)，即 12 单。若每月只能投入 40 小时，最多做 7 单。这时满单也不够。按 7 单反推，最低单价约为 356 元，且要有人接受。若每单要 7 小时，220 连人工都不够，增加订单会扩大经济损失。</p>
+<h3 id="guide-07--再算钱什么时候回来">再算钱什么时候回来</h3>
+<p>同样 12 单，若客户次月才结，首月先付 12×80＋600＝1,560 元。若连续两个月没有回款，垫款达 3,120 元，生活费另算。可谈分段验收和分段付款，给每位客户设未结金额上限。收了预付款也要留足履约和可能退款的钱。</p>
+<h3 id="guide-07--最后算最坏的一天">最后算最坏的一天</h3>
+<ul>
+<li><strong>摆摊。</strong> 假设备 80 份，每份材料 5 元，卖一份另付包装 1 元，售价 12 元，摊位交通 100 元。剩货全损。卖 60 份余 160 元，卖 40 份亏 60 元，至少卖 46 份才覆盖现金开销。若两个人各干 5 小时，卖 60 份时人均每小时仅 16 元。先分工作日和周末观察同类摊位，问清当地许可、地点和时段。<a href="https://public.huiji.gov.cn/D1102X/9435615.jhtml" rel="noopener noreferrer" target="_blank">郑州惠济区答复</a>仅作地方示例。</li>
+<li><strong>网店。</strong> 100 单每单 99 元，20 单全退且可原价再售。留存 80 件进价每件 45，全部发货每单 8，退件处理每件 10，推广 2,000，结算费用假设 320。剩 7,920－3,600－800－200－2,000－320＝1,000 元。退回的 20 件还压着 900 元货款。若全报废，只剩 100 元，尚未扣人工与固定费。</li>
+<li><strong>租店。</strong> 假设每月固定费 12,000，每单贡献 15，开 26 天，日均至少 31 单。再预留店主月工资 6,000，则日均至少 47 单。连续观察三个时段的真实付款笔数，别拿路过人数当订单。把装修、押金、转让和退租损失另外列出，签约前演算关店要花多少钱。</li>
+</ul></article><article id="guide-08"><div class="part">实作手册　 /　21　·　22</div><h1 id="guide-08--08-从第一句话到第-30-天">08　从第一句话到第 30 天</h1>
+<p><strong>第 1–3 天，定底线。</strong> 填现金表。写下本月最多能花的钱、能用的小时、最低可接受时薪。只选一张试单卡。没有试错金，就用已有工具做样品和访谈。</p>
+<p><strong>第 4–7 天，查需求。</strong> 收集 20 条线索，完成 5 次有效访谈。若没有人能说出近期为此付钱的经历，换一组客户。不要先买设备。</p>
+<p><strong>第 8–14 天，发出明确报价。</strong> 在允许接洽的渠道，向 10 位匹配客户单独提出小范围试单。记录拒绝原话。没人回复先查渠道，有人问却不成交先查信任、范围和交期。每轮只改一项。</p>
+<blockquote>
+<p>您提到周四要换菜单。我可以周二到店拍五款，周三交五张方图，含一次集中调整，共 150 元。菜品由店里准备。您需要的是这套图，还是还要适配外卖平台的尺寸？</p>
+</blockquote>
+<p><strong>第 15–21 天，交付并收钱。</strong> 写清双方、交付清单、不含事项、素材授权、期限、总价、支付节点、取消退款、修改次数和验收条件。保存确认记录。收到款再登记实收。先争取三笔互不关联的付费订单，亲友支持单单列。</p>
+<blockquote>
+<p>今天已交付约定的五张图，请核对品名、颜色和尺寸。如需调整，请在周五前一次列出。确认后按约定结清余款。下次换菜单大概在什么时候？</p>
+</blockquote>
+<p><strong>第 22–30 天，做选择。</strong> 把未成交的沟通也计时。用中位数和最差一单对照，找出差别。三单只能帮助排查问题。若报价两轮仍无付费，暂停该方向。若有订单但低于替代时薪，先缩范围或提价。若回款正常且有原价复购，再多开一个时段，暂缓增加固定成本。</p>
+<h3 id="guide-08--从兼职到全职的压力测试">从兼职到全职的压力测试</h3>
+<p>把过去几个月最大的客户删掉，再模拟订单减半、回款延后一个月。重新算家庭现金余额，并加回辞职后自己要承担的保障成本、休假和空档。若任何一周出现付不起必要开销的情况，保留主业继续验证。单个旺季不能代表全年。</p>
+<h3 id="guide-08--可复制的四行台账">可复制的四行台账</h3>
+<pre><code class="language-text">家庭｜日期｜期初余额｜确定到账｜必要支出｜到期还款｜期末余额
+线索｜日期｜渠道｜客户代号｜上次付费｜决策人｜下次需求｜报价｜结果与原因
+订单｜编号｜合同额｜实收｜退款｜材料物流｜获客费｜其他费用｜总工时｜尾款日
+月结｜月份｜成交客户｜复购客户｜已完成订单贡献｜固定费｜全部工时｜未回款｜库存成本
+</code></pre>
+<p>同笔费用只记一次。统计复购时只看已到复购周期的客户。利润表按已履约收入与对应成本算，现金表按实际收付日算。每周核对银行和平台结算记录。开业前按当地主管部门要求核实登记、许可、发票和纳税，费用按自己的情况填入。</p></article><article id="guide-09"><div class="part">实作手册　 /　22　·　22</div><h1 id="guide-09--09-证据边界与更新方法">09　证据边界与更新方法</h1>
+<p><a href="https://blogs.worldbank.org/en/impactevaluations/measuring-business-practices-small-firms" rel="noopener noreferrer" target="_blank">世界银行研究介绍</a>发现，小企业经营管理实践与销售、利润和生产率相关。选择记账、跟踪客户、比较成本这些低成本动作有研究依据，相关性无法承诺某个人的增收幅度。</p>
+<p><a href="https://www.bls.gov/opub/ted/2024/34-7-percent-of-business-establishments-born-in-2013-were-still-operating-in-2023.htm" rel="noopener noreferrer" target="_blank">美国劳工统计局</a>追踪 2013 年 3 月诞生的私营经营场所，到 2023 年 3 月仍在运营的占 34.7%。统计单位是经营场所，停止运营不等于亏损，更不能套成中国个体户十年失败率。看成功故事时，主动找同批退出者，问他们亏在租约、库存、获客还是账期。</p>
+<p><strong>版本说明</strong>　编排参考 <a href="https://github.com/eternity4719/HowToLiveBetter" rel="noopener noreferrer" target="_blank">高性价比人生指南</a>。本版使用公开网页、统计公报、采购公告、平台披露和新闻采访。视频案例限可检索的页面文字、标题和评论，未逐帧审计或取得后台流水。快手、小红书部分主要依据公开披露、帮助页和采访。没有对全网随机抽样，也没有可比的新手净利润分布，故不做项目收益排名。</p>
+<p><strong>新增案例模板</strong>　城市与日期｜来源链接｜付款方与交付物｜实际到账证据｜样本量及退出者｜全部人工与费用｜淡旺季｜不确定项｜下一次验证。只公布获授权的匿名数据。每季度重新询本地价格，给旧数据保留日期。若只能证实报价，就一直标注报价。</p></article>
+<footer><div><a id="prev">← 上一篇</a><a id="next">下一篇 →</a></div>《普通人的赚钱指南》编写组</footer>
+</main></div><script>"use strict";
+const $=id=>document.getElementById(id);
+const pages=[...document.querySelectorAll("article")];
+const links=[...$("toc").querySelectorAll("a")];
+function menu(open){
+  $("rail").classList.toggle("open",open);
+  $("menu").setAttribute("aria-expanded",String(open));
+}
+$("menu").onclick=()=>menu(!$("rail").classList.contains("open"));
+$("print").onclick=()=>window.print();
+function show(){
+  let id;
+  try{id=decodeURIComponent(location.hash.slice(1))}catch{ id="" }
+  let target=$(id);
+  const page=target?.closest("article")||pages[0];
+  const i=pages.indexOf(page);
+  pages.forEach((p,n)=>{
+    p.classList.toggle("active",n===i);
+    if(n===i) links[n].setAttribute("aria-current","page");
+    else links[n].removeAttribute("aria-current");
+  });
+  for(const [name,n] of [["prev",i-1],["next",i+1]]){
+    $(name).hidden=!pages[n];
+    if(pages[n]) $(name).href="#"+pages[n].id;
+  }
+  menu(false);
+  document.documentElement.classList.add("ready");
+  if(target&&page.contains(target)&&target!==page)target.scrollIntoView();
+  else window.scrollTo(0,0);
+  const rail=$("rail");
+  if(!rail.clientHeight||$("toc").hidden)return;
+  const top=links[i].offsetTop;
+  if(top<rail.scrollTop||top>rail.scrollTop+rail.clientHeight-60)rail.scrollTop=top-80;
+}
+window.addEventListener("hashchange",show);
+$("rail").onclick=e=>{if(e.target.closest("a"))menu(false)};
+document.onkeydown=e=>{if(e.key==="Escape")menu(false)};
+let passages=[];
+pages.forEach((page,n)=>{
+  page.querySelectorAll("h1,h2,h3,h4,p,li,tr,pre").forEach((el,i)=>{
+    if(el.closest("form"))return;
+    if(!el.id)el.id=page.id+"-p"+i;
+    passages.push([n,el.id,el.textContent]);
+  });
+});
+$("query").oninput=()=>{
+  const q=$("query").value.trim().toLowerCase();
+  const out=$("results");
+  out.replaceChildren();
+  out.hidden=!q;
+  $("toc").hidden=!!q;
+  if(!q)return;
+  const label=document.createElement("p");
+  out.append(label);
+  let count=0;
+  for(const [n,id,value] of passages){
+    const k=value.toLowerCase().indexOf(q);
+    if(k<0)continue;
+    count++;
+    const a=document.createElement("a"), small=document.createElement("small");
+    a.href="#"+id;
+    small.textContent=links[n].textContent;
+    const start=Math.max(0,k-18);
+    a.append(small,(start?"…":"")+value.slice(start,k+q.length+28));
+    out.append(a);
+  }
+  label.textContent=count?"找到 "+count+" 处匹配":"未找到相关内容，请换一个关键词。";
+};
+const money=x=>(x/100).toFixed(2)+" 元";
+function stock([p,q,r,w,b]){
+  const start=100*p+10000;
+  const net=1100*q+(100-q)*r-start;
+  const cap=net+100*p-8*w;
+  const line=n=>{
+    const k=Math.max(0,Math.ceil((start+n-100*r)/(1100-r)));
+    return k>100?"全部售出仍不足":k+" 件";
+  };
+  return ["先付 "+money(start)+(b<start?"，还缺 "+money(start-b):"，启动现金足够"),
+    "现金余款 "+money(net)+"，扣除时间价值后剩 "+money(net-8*w),
+    "现金保本需 "+line(0)+"，达到目标工钱需 "+line(8*w),
+    cap<0?"进价为零也达不到目标工钱":"每件进价上限 "+money(Math.floor(cap/100))].join("\n");
+}
+function fund([s,g,i,e,y]){
+  const annual=(i-e)*12-y;
+  return "月结余 "+money(annual/12)+" · "+(s>=g?"已达到目标":annual>0?
+    Math.ceil((g-s)*12/annual)+" 个月达标":"目前没有结余，先补缺口");
+}
+function shop([p,c,f,t,u,w,h,n]){
+  const amount=(p-c)*n-f, hours=t*n+u, max=Math.floor((h-u)/t);
+  const need=(v,z)=>v>0?Math.ceil(z/v)+" 单":v===0&&z===0?"任意单量持平":"正单量无法覆盖";
+  return ["覆盖固定费需 "+need(p-c,f)+"，含本人计薪需 "+need((p-c)*100-t*w,f*100+u*w),
+    max<0?"连额外工时都不足":"最多可做 "+max+" 单"+(n>max?"，预计单量超出可用时间":""),
+    "余款 "+money(amount)+"，耗时 "+hours/100+" 小时，折合 "+(hours?money(amount*100/hours):"—")+"/小时",
+    "扣除本人时间价值后剩 "+money(amount-hours*w/100)].join("\n");
+}
+for(const [id,fn] of Object.entries({stock,fund,shop})){
+  const form=$(id);
+  if(!form)continue;
+  const inputs=[...form.querySelectorAll("input")], result=form.querySelector("output");
+  function run(){
+    const bad=inputs.find(x=>!x.validity.valid);
+    result.textContent=bad?bad.parentElement.textContent+" · "+bad.validationMessage:
+      fn(inputs.map(x=>Math.round(x.valueAsNumber*(x.step==="1"?1:100))));
+  }
+  form.oninput=run;
+  form.onreset=()=>setTimeout(run,0);
+  form.onsubmit=e=>e.preventDefault();
+  run();
+}
+show();
+</script></body></html>
