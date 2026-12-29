@@ -44,45 +44,63 @@
 |38|[反诈材料第 17 项](https://tg.china-embassy.gov.cn/chn/lsfw/null/202507/P020250717645467572074.pdf#page=41)|[book/08](book/08.md) · [guide/06](guide/06.md)|
 |39|[中国建筑股份有限公司 2025 年合并资产负债表，流动资产部分](https://static.cninfo.com.cn/finalpage/2026-04-18/1225123336.PDF#page=10)|[book/09](book/09.md)|
 |40|[住建部与原国家工商总局 2017 版施工合同示范文本](https://htsfwb.samr.gov.cn/View?id=082423f0-e9cb-41a2-b88c-bdc70b5619d8)|[book/09](book/09.md)|
-|41|[农民工监测调查](https://www.stats.gov.cn/zwfwck/sjfb/202604/t20260430_1963472.html)|[guide/01](guide/01.md)|
-|42|[B站 · 小鱼摆摊日记](https://www.bilibili.com/video/BV1n24y1L7so/)|[guide/05](guide/05.md)|
-|43|[抖音 · 炒饭摊](https://www.douyin.com/video/7472618086156340537)|[guide/05](guide/05.md)|
-|44|[央视网转载采访](https://news.cctv.cn/2025/02/16/ARTIz4zOWnLPXmoB1ZOjUJgJ250216.shtml)|[guide/05](guide/05.md)|
-|45|[快手业绩公告](https://ir.kuaishou.com/zh-hans/news-releases/news-release-details/kuaishoukejifabu2025niandisijidujiquanniancaiwuyeji)|[guide/05](guide/05.md)|
-|46|[国家统计局](https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962323.html)|[guide/05](guide/05.md)|
-|47|[福州晚报 2025 年 2 月走访](https://zx.fuzhou.gov.cn/zz/csfz/fzdt/202502/t20250214_4976090.htm)|[guide/05](guide/05.md)|
-|48|[美团 2024 年披露](https://www.meituan.com/news/NN241225047010288)|[guide/05](guide/05.md)|
-|49|[小红书蒲公英帮助中心](https://pgy.xiaohongshu.com/help/list?id=97&userType=1)|[guide/05](guide/05.md)|
-|50|[郑州惠济区答复](https://public.huiji.gov.cn/D1102X/9435615.jhtml)|[guide/07](guide/07.md)|
-|51|[世界银行研究介绍](https://blogs.worldbank.org/en/impactevaluations/measuring-business-practices-small-firms)|[guide/09](guide/09.md)|
-|52|[美国劳工统计局](https://www.bls.gov/opub/ted/2024/34-7-percent-of-business-establishments-born-in-2013-were-still-operating-in-2023.htm)|[guide/09](guide/09.md)|
-|53|[高性价比人生指南](https://github.com/eternity4719/HowToLiveBetter)|[guide/09](guide/09.md)|
-|54|[《孟子·滕文公上》，许行章](https://zh.wikisource.org/wiki/孟子/滕文公上)|[library/01](library/01.md)|
-|55|[荀子《富国篇》，开篇至“足国之道”段](https://zh.wikisource.org/wiki/荀子/富國篇)|[library/01](library/01.md)|
-|56|[传世《管子》第七十三篇《国蓄》，“岁适美”一段](https://zh.wikisource.org/wiki/管子/第73篇國蓄)|[library/01](library/01.md)|
-|57|[古印度《政事论》第二卷第十六章，R. Shamasastry 英译本](https://www.wisdomlib.org/hinduism/book/kautilya-arthashastra/d/doc366062.html)|[library/01](library/01.md)|
-|58|[卞利《论明清时期徽商的法制观念》第 2 页录文](https://yangtze.silkroadinfo.org.cn/2016/8/8/200912412445914.pdf#page=2)|[library/01](library/01.md)|
-|59|[马勇虎《利用徽商文书资料 深化拓展徽商研究》](https://www.nopss.gov.cn/n1/2022/0328/c219544-32385707.html)|[library/01](library/01.md)|
-|60|[巴利《长部》第 31 经《善生经》，Bhikkhu Sujato 英译，26.19–26.22](https://suttacentral.net/dn31/en/sujato?lang=en&layout=linebyline&reference=main)|[library/01](library/01.md)|
-|61|[桓宽《盐铁论》卷一《本议第一》](https://zh.wikisource.org/wiki/鹽鐵論/卷01)|[library/01](library/01.md)|
-|62|[《经济论》英译本，第二十章末，伊斯科马科斯讲述父亲买地的段落](https://www.gutenberg.org/files/1173/1173-h/1173-h.htm)|[library/02](library/02.md)|
-|63|[《政治学》第一卷，Part XI，泰勒斯与榨油机](https://classics.mit.edu/Aristotle/politics.1.one.html)|[library/02](library/02.md)|
-|64|[北非学者伊本·赫勒敦，《历史绪论》英译本，第五章第九节“商业的含义、方法与种类”](https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter5/Ch_5_09.htm)|[library/02](library/02.md)|
-|65|[《商业性质概论》英译本，第一部第十三章，农户、运输商与零售商](https://www.econlib.org/library/NPDBooks/Cantillon/cntNT.html?chapter_num=15)|[library/02](library/02.md)|
-|66|[普林斯顿大学开罗藏经库项目，Moss. VII,17，档案号 9141，正面第 1–22 行及右边注](https://geniza.princeton.edu/en/documents/9141/)|[library/02](library/02.md)|
-|67|[1248 年 6 月 10 日，Bartholomew 向 Rolland Vendemmia 出具的代销确认书，福特汉姆大学史料集英译](https://sourcebooks.web.fordham.edu/source/1248sale-ack.asp)|[library/02](library/02.md)|
-|68|[1248 年 7 月 17 日，James Lavagne 向 William Cadenet 出具的购船份额确认书，福特汉姆大学史料集英译](https://sourcebooks.web.fordham.edu/source/1248pship3.asp)|[library/02](library/02.md)|
-|69|[《密西拿》Bava Metzia 4:3](https://www.sefaria.org/Mishnah_Bava_Metzia.4.3)|[library/02](library/02.md)|
-|70|[《巴比伦塔木德》同篇 49b，拉夫与舍穆埃尔的讨论](https://www.sefaria.org/Bava_Metzia.49b?lang=bi&with=all)|[library/02](library/02.md)|
-|71|[《古兰经》黄牛章 2:282，阿拉伯语及英译](https://quran.com/2/282)|[library/02](library/02.md)|
-|72|[纽约大都会艺术博物馆藏《商队账目》，藏号 66.245.10，约公元前 20–19 世纪](https://www.metmuseum.org/art/collection/search/325851)|[library/02](library/02.md)|
-|73|[Daniel Defoe，The Complete English Tradesman，1839 年版，第二十章，商人记账与盘店](https://www.gutenberg.org/cache/epub/14444/pg14444-images.html)|[library/02](library/02.md)|
-|74|[《资本论》第一卷第四章第一、二节](https://www.marxists.org/chinese/marx/capital/04.htm)|[library/03](library/03.md)|
-|75|[《企业的性质》1937 年，第二节](https://onlinelibrary.wiley.com/doi/10.1111/j.1468-0335.1937.tb00002.x)|[library/03](library/03.md)|
-|76|[原文扫描](https://wiki.santafe.edu/images/images/1/1c/Coase1937nature.of.the.firm.pdf#page=5)|[library/03](library/03.md)|
-|77|[《知识在社会中的运用》1945 年，锡的例子](https://www.econlib.org/library/Essays/hykKnw.html)|[library/03](library/03.md)|
-|78|[2009 年诺贝尔奖演讲《超越市场与国家》](https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf)|[library/03](library/03.md)|
-|79|[《前景理论》1979 年，价值函数与参照点](https://kahneman.scholar.princeton.edu/sites/g/files/toruqf3831/files/kahneman/files/prospect_theory.pdf)|[library/03](library/03.md)|
-|80|[1999 年 Wesco 股东信第 7 页](https://www.berkshirehathaway.com/wesco/cm1999.pdf#page=7)|[library/03](library/03.md)|
-|81|[伯克希尔 2014 年股东信中芒格的回顾](https://www.berkshirehathaway.com/letters/2014ltr.pdf#page=38)|[library/03](library/03.md)|
-|82|[小企业研究早期论文](https://economics.unibocconi.eu/sites/default/files/files/media/attachments/BusinessPracticesinSmallFirms_19021920150225101631.pdf)|[library/03](library/03.md)|
+|41|[《盐铁论·通有第三》](https://ctext.org/yan-tie-lun/tong-you/zhs)|[book/10](book/10.md)|
+|42|[国家信息中心《义乌专业市场发展历程、特征及启示》](https://www.sic.gov.cn/sic/81/455/1008/6995_pc.html)|[book/10](book/10.md)|
+|43|[改革历史报道](https://www.zjsjw.gov.cn/toutiao/201910/t20191024_2613370.shtml)|[book/10](book/10.md)|
+|44|[2018 年《经济学季刊》论文](https://doi.org/10.1093/qje/qjx049)|[book/10](book/10.md) · [guide/10](guide/10.md)|
+|45|[作者论文全文](https://poverty-action.org/sites/default/files/publications/Kai%20and%20Szeidl%202018.pdf)|[book/10](book/10.md)|
+|46|[原始论文](https://pubmed.ncbi.nlm.nih.gov/28935805/)|[book/10](book/10.md)|
+|47|[调查数据说明](https://microdata.worldbank.org/catalog/2860)|[book/10](book/10.md)|
+|48|[2025 年期刊论文](https://www.aeaweb.org/articles?id=10.1257/aeri.20240581)|[book/10](book/10.md)|
+|49|[世界银行复现包](https://reproducibility.worldbank.org/catalog/237)|[book/10](book/10.md)|
+|50|[de Mel、McKenzie、Woodruff，2019 年《美国经济学杂志：应用经济学》](https://www.aeaweb.org/articles?id=10.1257%2Fapp.20170497)|[book/10](book/10.md) · [guide/10](guide/10.md)|
+|51|[2024 年工作论文《Moving to Profitability?》](https://carolynpelnik.com/wp-content/uploads/2024/11/pelnik_jmp-2.pdf)|[book/10](book/10.md)|
+|52|[CEPR 研究简报](https://grp.cepr.org/publications/steg-policy-brief/why-dont-microentrepreneurs-move-better-locations)|[book/10](book/10.md)|
+|53|[《人民法院服务新时代东北全面振兴典型案例（第二批）》第 2、4 案](https://www.court.gov.cn/zixun/xiangqing/496351.html)|[book/10](book/10.md)|
+|54|[农民工监测调查](https://www.stats.gov.cn/zwfwck/sjfb/202604/t20260430_1963472.html)|[guide/01](guide/01.md)|
+|55|[B站 · 小鱼摆摊日记](https://www.bilibili.com/video/BV1n24y1L7so/)|[guide/05](guide/05.md)|
+|56|[抖音 · 炒饭摊](https://www.douyin.com/video/7472618086156340537)|[guide/05](guide/05.md)|
+|57|[央视网转载采访](https://news.cctv.cn/2025/02/16/ARTIz4zOWnLPXmoB1ZOjUJgJ250216.shtml)|[guide/05](guide/05.md)|
+|58|[快手业绩公告](https://ir.kuaishou.com/zh-hans/news-releases/news-release-details/kuaishoukejifabu2025niandisijidujiquanniancaiwuyeji)|[guide/05](guide/05.md)|
+|59|[国家统计局](https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962323.html)|[guide/05](guide/05.md)|
+|60|[福州晚报 2025 年 2 月走访](https://zx.fuzhou.gov.cn/zz/csfz/fzdt/202502/t20250214_4976090.htm)|[guide/05](guide/05.md)|
+|61|[美团 2024 年披露](https://www.meituan.com/news/NN241225047010288)|[guide/05](guide/05.md)|
+|62|[小红书蒲公英帮助中心](https://pgy.xiaohongshu.com/help/list?id=97&userType=1)|[guide/05](guide/05.md)|
+|63|[郑州惠济区答复](https://public.huiji.gov.cn/D1102X/9435615.jhtml)|[guide/07](guide/07.md)|
+|64|[世界银行研究介绍](https://blogs.worldbank.org/en/impactevaluations/measuring-business-practices-small-firms)|[guide/09](guide/09.md)|
+|65|[美国劳工统计局](https://www.bls.gov/opub/ted/2024/34-7-percent-of-business-establishments-born-in-2013-were-still-operating-in-2023.htm)|[guide/09](guide/09.md)|
+|66|[高性价比人生指南](https://github.com/eternity4719/HowToLiveBetter)|[guide/09](guide/09.md)|
+|67|[OpenStax 机会筛选](https://openstax.org/books/entrepreneurship/pages/5-2-researching-potential-business-opportunities)|[guide/10](guide/10.md) · [library/04](library/04.md)|
+|68|[FDIC 现金流工具书](https://www.fdic.gov/consumer-resource-center/mssb-m10-pg.pdf)|[guide/10](guide/10.md) · [library/04](library/04.md)|
+|69|[《孟子·滕文公上》，许行章](https://zh.wikisource.org/wiki/孟子/滕文公上)|[library/01](library/01.md)|
+|70|[荀子《富国篇》，开篇至“足国之道”段](https://zh.wikisource.org/wiki/荀子/富國篇)|[library/01](library/01.md)|
+|71|[传世《管子》第七十三篇《国蓄》，“岁适美”一段](https://zh.wikisource.org/wiki/管子/第73篇國蓄)|[library/01](library/01.md)|
+|72|[古印度《政事论》第二卷第十六章，R. Shamasastry 英译本](https://www.wisdomlib.org/hinduism/book/kautilya-arthashastra/d/doc366062.html)|[library/01](library/01.md)|
+|73|[卞利《论明清时期徽商的法制观念》第 2 页录文](https://yangtze.silkroadinfo.org.cn/2016/8/8/200912412445914.pdf#page=2)|[library/01](library/01.md)|
+|74|[马勇虎《利用徽商文书资料 深化拓展徽商研究》](https://www.nopss.gov.cn/n1/2022/0328/c219544-32385707.html)|[library/01](library/01.md)|
+|75|[巴利《长部》第 31 经《善生经》，Bhikkhu Sujato 英译，26.19–26.22](https://suttacentral.net/dn31/en/sujato?lang=en&layout=linebyline&reference=main)|[library/01](library/01.md)|
+|76|[桓宽《盐铁论》卷一《本议第一》](https://zh.wikisource.org/wiki/鹽鐵論/卷01)|[library/01](library/01.md)|
+|77|[《经济论》英译本，第二十章末，伊斯科马科斯讲述父亲买地的段落](https://www.gutenberg.org/files/1173/1173-h/1173-h.htm)|[library/02](library/02.md)|
+|78|[《政治学》第一卷，Part XI，泰勒斯与榨油机](https://classics.mit.edu/Aristotle/politics.1.one.html)|[library/02](library/02.md)|
+|79|[北非学者伊本·赫勒敦，《历史绪论》英译本，第五章第九节“商业的含义、方法与种类”](https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter5/Ch_5_09.htm)|[library/02](library/02.md)|
+|80|[《商业性质概论》英译本，第一部第十三章，农户、运输商与零售商](https://www.econlib.org/library/NPDBooks/Cantillon/cntNT.html?chapter_num=15)|[library/02](library/02.md)|
+|81|[普林斯顿大学开罗藏经库项目，Moss. VII,17，档案号 9141，正面第 1–22 行及右边注](https://geniza.princeton.edu/en/documents/9141/)|[library/02](library/02.md)|
+|82|[1248 年 6 月 10 日，Bartholomew 向 Rolland Vendemmia 出具的代销确认书，福特汉姆大学史料集英译](https://sourcebooks.web.fordham.edu/source/1248sale-ack.asp)|[library/02](library/02.md)|
+|83|[1248 年 7 月 17 日，James Lavagne 向 William Cadenet 出具的购船份额确认书，福特汉姆大学史料集英译](https://sourcebooks.web.fordham.edu/source/1248pship3.asp)|[library/02](library/02.md)|
+|84|[《密西拿》Bava Metzia 4:3](https://www.sefaria.org/Mishnah_Bava_Metzia.4.3)|[library/02](library/02.md)|
+|85|[《巴比伦塔木德》同篇 49b，拉夫与舍穆埃尔的讨论](https://www.sefaria.org/Bava_Metzia.49b?lang=bi&with=all)|[library/02](library/02.md)|
+|86|[《古兰经》黄牛章 2:282，阿拉伯语及英译](https://quran.com/2/282)|[library/02](library/02.md)|
+|87|[纽约大都会艺术博物馆藏《商队账目》，藏号 66.245.10，约公元前 20–19 世纪](https://www.metmuseum.org/art/collection/search/325851)|[library/02](library/02.md)|
+|88|[Daniel Defoe，The Complete English Tradesman，1839 年版，第二十章，商人记账与盘店](https://www.gutenberg.org/cache/epub/14444/pg14444-images.html)|[library/02](library/02.md)|
+|89|[《资本论》第一卷第四章第一、二节](https://www.marxists.org/chinese/marx/capital/04.htm)|[library/03](library/03.md)|
+|90|[《企业的性质》1937 年，第二节](https://onlinelibrary.wiley.com/doi/10.1111/j.1468-0335.1937.tb00002.x)|[library/03](library/03.md)|
+|91|[原文扫描](https://wiki.santafe.edu/images/images/1/1c/Coase1937nature.of.the.firm.pdf#page=5)|[library/03](library/03.md)|
+|92|[《知识在社会中的运用》1945 年，锡的例子](https://www.econlib.org/library/Essays/hykKnw.html)|[library/03](library/03.md)|
+|93|[2009 年诺贝尔奖演讲《超越市场与国家》](https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf)|[library/03](library/03.md)|
+|94|[《前景理论》1979 年，价值函数与参照点](https://kahneman.scholar.princeton.edu/sites/g/files/toruqf3831/files/kahneman/files/prospect_theory.pdf)|[library/03](library/03.md)|
+|95|[1999 年 Wesco 股东信第 7 页](https://www.berkshirehathaway.com/wesco/cm1999.pdf#page=7)|[library/03](library/03.md)|
+|96|[伯克希尔 2014 年股东信中芒格的回顾](https://www.berkshirehathaway.com/letters/2014ltr.pdf#page=38)|[library/03](library/03.md)|
+|97|[小企业研究早期论文](https://economics.unibocconi.eu/sites/default/files/files/media/attachments/BusinessPracticesinSmallFirms_19021920150225101631.pdf)|[library/03](library/03.md)|
+|98|[Start and Improve Your Business（SIYB）](https://www.ilo.org/empent/areas/start-and-improve-your-business/WCMS_537070/lang--en/index.htm)|[library/04](library/04.md)|
+|99|[2015 年《Improve your business: record keeping》](https://researchrepository.ilo.org/esploro/outputs/encyclopediaEntry/Improve-your-business-record-keeping/995219387802676)|[library/04](library/04.md)|
+|100|[第 12.1 节](https://openstax.org/books/entrepreneurship/pages/12-1-building-and-connecting-to-networks)|[library/04](library/04.md)|

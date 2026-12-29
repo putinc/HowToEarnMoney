@@ -31,4 +31,6 @@ assert 99*80-45*100-800-200-2000-320==100
 assert math.ceil(18000/624*100)==2885
 assert math.ceil((600+35*10)/(300-80-4*35))==12
 assert (40-10)//4==7
+assert math.ceil(3300/(300-80))==15
+assert 10*(300-80)-3300==-1100
 print(len(parts),'readings,',len(seen),'unique URLs. Selected arithmetic checks passed.')
