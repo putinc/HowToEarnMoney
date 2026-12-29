@@ -150,7 +150,7 @@ def contents():
     filenames = {path: f"ch{n:03d}.xhtml" for n, path in enumerate(sources, 1)}
     front = page(TITLE, f"""<section class="titlepage" epub:type="titlepage">
 <p class="part">第一卷</p><h1>普通人的赚钱指南</h1>
-<p class="subtitle">从第一笔收入到重新开始</p><p>0.4 试读本 · 2026-12-29</p>
+<p class="subtitle">从第一笔收入到重新开始</p><p>0.5 试读本 · 2026-12-29</p>
 <p class="author">{escape(AUTHOR)}</p><p><a href="nav.xhtml">目　录</a></p></section>""")
     pages = {"title.xhtml": front, "nav.xhtml": ""}
     toc = []

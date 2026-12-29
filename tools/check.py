@@ -33,4 +33,15 @@ assert math.ceil((600+35*10)/(300-80-4*35))==12
 assert (40-10)//4==7
 assert math.ceil(3300/(300-80))==15
 assert 10*(300-80)-3300==-1100
+assert math.isclose((7200-1000)/250,24.8)
+assert math.isclose((150-25)/6,20.8333333333)
+assert math.isclose((100-15-20)/3,21.6666666667)
+assert (1000*.48-120)/16==22.5
+assert (750-375-70-1600/20)/10==22.5
+assert (70*(12-1)+30*2-100-200)/100==5.3
+assert (70*(12-1)-100-200)/100==4.7
+cards=(ROOT/'guide/11.md').read_text(encoding='utf-8')
+assert re.findall(r'^## (E[0-9]{3})$',cards,re.M)==[f'E{i:03}' for i in range(1,13)]
+for card in re.split(r'^## E[0-9]{3}$',cards,flags=re.M)[1:]:
+    assert all(x in card for x in ('**适合**','**投入**','**具体操作','**可验收结果**','https://')), card[:80]
 print(len(parts),'readings,',len(seen),'unique URLs. Selected arithmetic checks passed.')
