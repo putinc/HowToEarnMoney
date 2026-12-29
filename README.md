@@ -6,9 +6,9 @@
 
 这本书把“会赚钱”拆成能检查的具体问题。付钱的人是谁？一笔生意最多能垫多少钱？多做一单，谁多拿了钱？如果猜错了，还有没有机会重新开始？
 
-[从序言开始](book/00.md)　·　[下载 PDF](https://raw.githubusercontent.com/putinc/HowToEarnMoney/main/guidebook.pdf)　·　[下载 EPUB](https://raw.githubusercontent.com/putinc/HowToEarnMoney/main/guidebook.epub)　·　[离线阅读与计算器](index.html)　·　[原文与数据索引](SOURCES.md)
+[打开在线阅读与检索页](https://putinc.github.io/HowToEarnMoney/)　·　[从序言开始](book/00.md)　·　[下载 PDF](https://raw.githubusercontent.com/putinc/HowToEarnMoney/main/guidebook.pdf)　·　[下载 EPUB](https://raw.githubusercontent.com/putinc/HowToEarnMoney/main/guidebook.epub)　·　[离线阅读与计算器](index.html)　·　[原文与数据索引](SOURCES.md)
 
-网页版请下载 index.html 后用浏览器打开。可以全文检索、打印、估算攒钱时间、进货上限和接单时薪。计算在本机完成。EPUB 适合在电子书阅读器中批注，不含交互控件。
+网页版可以直接打开在线阅读页，也可以下载 index.html 后离线阅读。可以全文检索、打印、估算攒钱时间、进货上限和接单时薪。计算在本机完成。EPUB 适合在电子书阅读器中批注，不含交互控件。
 
 ## 从一道题开始
 
