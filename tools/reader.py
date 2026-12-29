@@ -86,10 +86,11 @@ def render():
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-{digest}'; form-action 'none'; base-uri 'none'">
 <title>{escape(TITLE)}</title><style>{(TOOLS / 'reader.css').read_text(encoding='utf8')}</style></head>
 <body><header><button id="menu" aria-expanded="false" aria-controls="rail">目录与搜索</button>
-<a class="brand" href="#{escape(ids[files[0]])}">普通人的赚钱指南</a><span>第一卷　从第一笔收入到重新开始 · 0.5试读本</span>
-<button id="print">打印全书</button></header>
+<a class="brand" href="#{escape(ids[files[0]])}">普通人的赚钱指南</a><span>第一卷　从第一笔收入到重新开始 · 0.6试读本</span>
+<a class="download" href="https://putinc.github.io/HowToEarnMoney/guidebook.pdf" target="_blank" rel="noopener noreferrer">下载 PDF</a><button id="print">打印全书</button></header>
 <div class="layout"><aside id="rail"><label class="find">全文检索<input id="query" type="search" placeholder="搜索原典、概念或案例" autocomplete="off"></label>
-<div class="quick"><a href="#stock">进货</a><a href="#fund">攒钱</a><a href="#shop">接单</a><a href="#guide-11">编号指南</a></div>
+<div class="quick"><a href="#stock">进货</a><a href="#fund">攒钱</a><a href="#shop">接单</a><a href="#guide-11">编号指南</a><a href="#guide-12">行业</a></div>
+<div class="quick"><a href="https://putinc.github.io/HowToEarnMoney/guidebook.epub" target="_blank" rel="noopener noreferrer">下载 EPUB</a></div>
 <nav id="toc">{''.join(toc)}</nav><div id="results" hidden></div></aside>
 <main>{''.join(chapters)}
 <footer><div><a id="prev">← 上一篇</a><a id="next">下一篇 →</a></div>{escape(AUTHOR)}</footer>

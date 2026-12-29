@@ -69,3 +69,7 @@ th,td{min-width:0;padding:4px;background:white;color:black}
 h1,h2,h3{break-after:avoid}
 tr{break-inside:avoid}
 }
+
+header .download{display:inline-block;white-space:nowrap;color:white;background:#27675a;padding:8px 11px;border-radius:4px;text-decoration:none;font:600 14px var(--ui)}
+.quick{flex-wrap:wrap}
+@media(max-width:860px){header .download{font-size:12px;padding:7px 6px}#print{display:none}}

@@ -40,8 +40,20 @@ assert (1000*.48-120)/16==22.5
 assert (750-375-70-1600/20)/10==22.5
 assert (70*(12-1)+30*2-100-200)/100==5.3
 assert (70*(12-1)-100-200)/100==4.7
-cards=(ROOT/'guide/11.md').read_text(encoding='utf-8')
-assert re.findall(r'^## (E[0-9]{3})$',cards,re.M)==[f'E{i:03}' for i in range(1,13)]
-for card in re.split(r'^## E[0-9]{3}$',cards,flags=re.M)[1:]:
-    assert all(x in card for x in ('**适合**','**投入**','**具体操作','**可验收结果**','https://')), card[:80]
+for number,start,end in ((11,1,13),(12,13,21)):
+    cards=(ROOT/f'guide/{number}.md').read_text(encoding='utf-8')
+    assert re.findall(r'^## (E[0-9]{3})$',cards,re.M)==[f'E{i:03}' for i in range(start,end)]
+    for card in re.split(r'^## E[0-9]{3}$',cards,flags=re.M)[1:]:
+        assert all(x in card for x in ('**适合**','**投入**','**具体操作','**可验收结果**','https://')), card[:80]
+assert (3000//60,6000//60,150//2)==(50,100,75)
+assert 3000*10-6000==24000 and 600000*.04==24000
+assert round((1-1/1.03)*100,2)==2.91
+assert (240//3,(240+150)//3)==(80,130)
+assert (680//17,(680+340)//17,10*2*2.5)==(40,60,50)
+assert 4000*.25-900-120==-20
+assert (2*40-20)/3==20
+assert (480//40)*(30-5)-200==100
+assert 1000-700-200+100-20==180
+assert (5*200-200-400)/10==40
+assert 18000-15000-4000==-1000
 print(len(parts),'readings,',len(seen),'unique URLs. Selected arithmetic checks passed.')
